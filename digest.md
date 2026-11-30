@@ -1,27 +1,27 @@
-# The Wonderland Brief — week of 2026-11-23
+# The Wonderland Brief — week of 2026-11-30
 
 *What moved in venture this week — headlines and conversations worth your attention, from the Wonderland wire.*
 
 ## On the wire
 
-- **[Tamara expands debt financing facilities by $400 million with two global banks](https://www.wamda.com/2026/11/tamara-expands-debt-financing-facilities-400-million-global-banks)** · Wamda · Nov 23
-- **[Jordanian fintech invoiceQ raises $5 million in oversubscribed Series A](https://www.wamda.com/2026/11/jordanian-fintech-invoiceq-raises-5-million-oversubscribed-series-a)** · Wamda · Nov 23
-- **[Beyond tickets: How LightSprint.ai is building a multiplayer software factory where PMs and designers ship with engineers](https://yourstory.com/2026/11/lightsprintai-software-factory-pms-designers-engineers)** · YourStory · Nov 23
-- **[Theseus Robotics secures €455k to put robots to work in supermarkets across Europe and US](https://www.eu-startups.com/2026/11/theseus-robotics-secures-e455k-to-put-robots-to-work-in-supermarkets-across-europe-and-us/)** · EU-Startups · Nov 23
-- **[Data Security Startup Matters.AI Nets ₹115 Cr From Tanglin Venture Partners, Others](https://inc42.com/buzz/data-security-startup-matters-ai-nets-%e2%82%b9115-cr-from-tanglin-venture-partners-others/)** · Inc42 · Nov 23
-- **[Zavya Nets ₹22.6 Cr To Scale Everyday Silver Jewellery Biz](https://inc42.com/buzz/zavya-nets-%e2%82%b922-6-cr-to-scale-everyday-silver-jewellery-biz/)** · Inc42 · Nov 23
-- **[Mapping the trailblazers in Korea’s health sector](https://www.techinasia.com/visual-story/mapping-trailblazers-koreas-health-sector)** · Tech in Asia · Nov 23
-- **[Top 5 Popular AI Ordering System for Manufacturers in Singapore: 2027 Enterprise Guide](https://e27.co/top-5-popular-ai-ordering-system-for-manufacturers-in-singapore-20261123/)** · e27 · Nov 23
-- **[China's prison for the elite is massively expanding](https://www.economist.com/china/2026/11/19/chinas-prison-for-the-elite-is-massively-expanding)** · Hacker News · Nov 23
-- **[Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round](https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round)** · YourStory · Nov 23
+- **[The Middle East’s AI opportunity is measured in tokens, not chips](https://www.wamda.com/2026/11/middle-east-ai-opportunity-measured-tokens-chips)** · Wamda · Nov 30
+- **[People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)** · Hacker News · Nov 30
+- **[A Venture Investor On What It Takes For AI To Earn More Enterprise Spending](https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/)** · Crunchbase News · Nov 30
+- **[Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)** · Sifted · Nov 30
+- **[Two independent directors resign from Meesho board](https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board)** · YourStory · Nov 30
+- **[Singapore folds SGInnovate and ACE.SG into one startup body. Now comes the hard part](https://e27.co/singapore-folds-sginnovate-and-ace-sg-into-one-startup-body-now-comes-the-hard-part-20261130/)** · e27 · Nov 30
+- **[Building trust in every connection: How AI is making real-time digital interactions safer in India](https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india)** · YourStory · Nov 30
+- **[Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models](https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/)** · Inc42 · Nov 30
+- **[OpenAI says Indian copyright law cannot cover overseas AI training](https://www.techinasia.com/openai-launches-free-tool-detect-child-abuse-images)** · Tech in Asia · Nov 30
+- **[ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations](https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/)** · Inc42 · Nov 30
 
 ## In the listening room
 
-- **[The One-Person Biotech | OpenAI Life Sciences](https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB)** · a16z Podcast · 66 min
-- **[Rothy's: Roth Martin. The Art Dealer Who Built a $1B Shoe Brand from Plastic Bottles](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9564565828.mp3)** · How I Built This · 83 min
-- **[20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? | "Fire the Bankers": Why Most VCs Won't Survive AI | Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha](https://thetwentyminutevc.libsyn.com/20vc-nvidia-without-jensen-is-anthropic-the-real-winner-fire-the-bankers-why-most-vcs-wont-survive-ai-why-the-inference-layer-is-uninvestable-and-tranched-rounds-should-be-banned-with-anjney-midha)** · The Twenty Minute VC · 56 min
-- **[First principles: What it takes to be a great product manager in the AI era | Sherif Mansour](https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to)** · Lenny's Podcast
-- **[Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt)** · a16z Podcast · 47 min
+- **[What Actually Makes a Startup Defensible? | Andrey Fradkin](https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA)** · a16z Podcast · 50 min
+- **[PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3)** · How I Built This · 79 min
+- **[20VC: Why It's BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap](https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap)** · The Twenty Minute VC · 63 min
+- **[Coding is solved—now what do we do? | Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)** · Lenny's Podcast
+- **[Why the Road to Rosie Starts With a Vacuum | Matic](https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW)** · a16z Podcast · 18 min
 
 ---
 *Assembled from the [Wonderland wire](https://wonderland-venture-intelligence.vercel.app/track.html) and [Airwaves](https://wonderland-venture-intelligence.vercel.app/listen.html). For information only — not investment advice.*
