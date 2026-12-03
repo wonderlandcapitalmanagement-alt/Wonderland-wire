@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-02T00:42:53.719512+00:00",
+  "updated": "2026-12-03T01:17:50.904050+00:00",
   "items": [
+    {
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Podcast",
+      "host": "Dwarkesh Patel",
+      "category": "Interview & News",
+      "duration": "",
+      "published": "2026-12-02T19:23:03+00:00",
+      "audio": "https://substack-post-media.s3.amazonaws.com/public/images/73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+      "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "57 min",
+      "published": "2026-12-02T19:02:25+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c690e9ab-83c6-4ed6-bd00-b5a20d8ebf84/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c690e9ab-83c6-4ed6-bd00-b5a20d8ebf84&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "How To Build The Future: Supabase",
+      "url": "https://podcasters.spotify.com/pod/show/ycombinator/episodes/How-To-Build-The-Future-Supabase-e3td2p2",
+      "source": "Y Combinator Startup Podcast",
+      "host": "Y Combinator",
+      "category": "Founder & Operator",
+      "duration": "1 min",
+      "published": "2026-12-02T06:40:40+00:00",
+      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/130500834/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438163703-44100-2-ec93922084e4a8.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Be brief. Be brilliant. Be gone.",
       "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
@@ -14184,49 +14226,6 @@
         "Opinion"
       ],
       "summary": ""
-    },
-    {
-      "title": "The $9B Startup That Wants to Create a Billion New Developers",
-      "url": "https://podcasters.spotify.com/pod/show/ycombinator/episodes/The-9B-Startup-That-Wants-to-Create-a-Billion-New-Developers-e3if7q6",
-      "source": "Y Combinator Startup Podcast",
-      "host": "Y Combinator",
-      "category": "Founder & Operator",
-      "duration": "39 min",
-      "published": "2026-04-25T16:33:27+00:00",
-      "topics": [
-        "Opinion"
-      ],
-      "summary": "",
-      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/119037190/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-25%2F422858940-44100-2-ffbd6836d47b5.mp3"
-    },
-    {
-      "title": "Possible: Netflix co-founder Reed Hastings: stories, schools, superpowers",
-      "url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/e7bfcc23-5a97-405a-ae65-22f18e9b7a30.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "source": "Masters of Scale",
-      "host": "Reid Hoffman & guests",
-      "category": "Founder & Operator",
-      "duration": "59 min",
-      "published": "2026-04-25T09:00:00+00:00",
-      "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/e7bfcc23-5a97-405a-ae65-22f18e9b7a30.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "topics": [
-        "Opinion"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "20Product: Replit CEO on Why Coding Models Are Plateauing | Why the SaaS Apocalypse is Justified: Will Incumbents Be Replaced? | Why IDEs Are Dead and Do PMs Survive the Next 3-5 Years with Amjad Masad",
-      "url": "https://thetwentyminutevc.libsyn.com/20product-replit-ceo-on-why-coding-models-are-plateauing-why-the-saas-apocalypse-is-justified-will-incumbents-be-replaced-why-ides-are-dead-and-do-pms-survive-the-next-3-5-years-with-amjad-masad",
-      "source": "The Twenty Minute VC",
-      "host": "Harry Stebbings",
-      "category": "Interview & News",
-      "duration": "46 min",
-      "published": "2026-04-25T07:07:00+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "Opinion"
-      ],
-      "summary": "Replit's CEO argues that coding model improvements are hitting a plateau and makes the case that traditional IDEs are becoming obsolete in an AI-native development workflow. He also debates whether the SaaS incumbent disruption narrative is justified and what it means for the long-term relevance of product management roles, a relevant signal for deep-tech and enterprise software investors.",
-      "audio": "https://traffic.libsyn.com/secure/thetwentyminutevc/20Product__Amjad_Masad__Replit.mp3?dest-id=240976"
     }
   ]
 }
