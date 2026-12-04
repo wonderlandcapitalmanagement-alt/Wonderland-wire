@@ -7,7 +7,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 6,
     "via": "direct"
   },
   {
@@ -51,7 +51,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -62,7 +62,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 13,
+    "new": 20,
     "via": "direct"
   },
   {
@@ -84,7 +84,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 7,
+    "new": 6,
     "via": "direct"
   },
   {
@@ -106,7 +106,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 4,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -115,10 +115,10 @@
     "url": "https://tech.eu/feed/",
     "status": 403,
     "bozo": 1,
-    "error": null,
-    "entries": 20,
-    "new": 5,
-    "via": "proxy"
+    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "entries": 0,
+    "new": 0,
+    "via": "direct"
   },
   {
     "name": "EU-Startups",
@@ -139,7 +139,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 5,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -182,7 +182,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 11,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -193,7 +193,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 13,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -237,7 +237,7 @@
     "bozo": 0,
     "error": null,
     "entries": 36,
-    "new": 7,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -248,7 +248,7 @@
     "bozo": 0,
     "error": null,
     "entries": 50,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -281,7 +281,7 @@
     "bozo": 0,
     "error": null,
     "entries": 2000,
-    "new": 7,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -303,7 +303,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -336,7 +336,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -345,10 +345,10 @@
     "url": "https://www.lavca.org/feed/",
     "status": 403,
     "bozo": 1,
-    "error": null,
-    "entries": 10,
+    "error": "<unknown>:2:39: junk after document element",
+    "entries": 0,
     "new": 0,
-    "via": "proxy"
+    "via": "direct"
   },
   {
     "name": "LABS",
@@ -369,7 +369,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -468,7 +468,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 5,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -479,7 +479,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 5,
+    "new": 4,
     "via": "direct"
   },
   {
