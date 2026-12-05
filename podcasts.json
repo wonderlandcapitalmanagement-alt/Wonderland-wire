@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-05T05:12:38.172556+00:00",
+  "updated": "2026-12-05T14:54:17.369583+00:00",
   "items": [
+    {
+      "title": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Rich Socher @ Recursive",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
+      "source": "The Twenty Minute VC",
+      "host": "Harry Stebbings",
+      "category": "Interview & News",
+      "duration": "57 min",
+      "published": "2026-12-05T13:47:00+00:00",
+      "audio": "https://traffic.libsyn.com/secure/thetwentyminutevc/Rich_Socher__Recursive.mp3?dest-id=240976",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Who Decides Which AI Model Is Best? | Arena",
+      "url": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "13 min",
+      "published": "2026-12-05T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/60bac0bf-783c-44f0-99e7-7e4bc6eca180/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=60bac0bf-783c-44f0-99e7-7e4bc6eca180&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
       "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
@@ -14190,34 +14218,6 @@
       ],
       "summary": "This roundup covers Anthropic's $45BN raise amid compute constraints, OpenAI's competitive response with GPT-5.5 and Codex, and China's blocking of a $2BN Manus-Meta deal. It also touches on Thoma Bravo ceding control of Medallia to creditors and a bullish case for Google, giving investors a compressed view of shifting power dynamics among AI labs and PE-backed software firms.",
       "audio": "https://traffic.libsyn.com/secure/thetwentyminutevc/The_Trio_EP.54.mp3?dest-id=240976"
-    },
-    {
-      "title": "The $10M+ Bet on a Beanie That Reads Your Brain | Sabi & the Future of BCI | E2282",
-      "url": "https://4a885955-6823-4b22-a3e1-a526c25516a5.libsyn.com/the-10m-bet-on-a-beanie-that-reads-your-brain-sabi-the-future-of-bci-e2282",
-      "source": "This Week in Startups",
-      "host": "Jason Calacanis",
-      "category": "Interview & News",
-      "duration": "55 min",
-      "published": "2026-04-29T20:53:36+00:00",
-      "audio": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/4a885955-6823-4b22-a3e1-a526c25516a5/423146144-44100-2-72c446e47c9b5.mp3?dest-id=5500155",
-      "topics": [
-        "Opinion"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Reiner Pope – The math behind how LLMs are trained and served",
-      "url": "https://www.dwarkesh.com/p/reiner-pope",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-04-29T17:07:03+00:00",
-      "topics": [
-        "AI & Deep Tech"
-      ],
-      "summary": "Reiner Pope breaks down the underlying computational math driving both training and inference for large language models. This offers LPs and GPs a clearer technical framework for evaluating infrastructure costs and efficiency claims made by AI-focused portfolio companies.",
-      "audio": "https://api.substack.com/feed/podcast/195859978/26c19662ae988720a5c793e5f1acbf55.mp3"
     }
   ]
 }
