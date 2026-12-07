@@ -1,27 +1,27 @@
-# The Wonderland Brief — week of 2026-11-30
+# The Wonderland Brief — week of 2026-12-07
 
 *What moved in venture this week — headlines and conversations worth your attention, from the Wonderland wire.*
 
 ## On the wire
 
-- **[The Middle East’s AI opportunity is measured in tokens, not chips](https://www.wamda.com/2026/11/middle-east-ai-opportunity-measured-tokens-chips)** · Wamda · Nov 30
-- **[People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)** · Hacker News · Nov 30
-- **[A Venture Investor On What It Takes For AI To Earn More Enterprise Spending](https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/)** · Crunchbase News · Nov 30
-- **[Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)** · Sifted · Nov 30
-- **[Two independent directors resign from Meesho board](https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board)** · YourStory · Nov 30
-- **[Singapore folds SGInnovate and ACE.SG into one startup body. Now comes the hard part](https://e27.co/singapore-folds-sginnovate-and-ace-sg-into-one-startup-body-now-comes-the-hard-part-20261130/)** · e27 · Nov 30
-- **[Building trust in every connection: How AI is making real-time digital interactions safer in India](https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india)** · YourStory · Nov 30
-- **[Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models](https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/)** · Inc42 · Nov 30
-- **[OpenAI says Indian copyright law cannot cover overseas AI training](https://www.techinasia.com/openai-launches-free-tool-detect-child-abuse-images)** · Tech in Asia · Nov 30
-- **[ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations](https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/)** · Inc42 · Nov 30
+- **[UAE’s Retailhub raises $1.2 million in seed funding](https://www.wamda.com/2026/12/uae-retailhub-raises-1-2-million-seed-funding)** · Wamda · Dec 7
+- **[Egyptian gaming studio Eldera raises funding led by KenKo Ventures](https://www.wamda.com/2026/12/egyptian-gaming-studio-eldera-raises-funding-led-kenko-ventures)** · Wamda · Dec 7
+- **[Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died](https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating)** · Hacker News · Dec 7
+- **[Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer)** · Hacker News · Dec 7
+- **[The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)** · TechCrunch · Dec 7
+- **[Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)** · TechCrunch · Dec 7
+- **[AI startup Viktor raises $100m Series B at $2bn valuation](https://sifted.eu/articles/viktor-ai-startup-funding-round/)** · Sifted · Dec 7
+- **[Revolut denies pushing out staff for raising money laundering concerns](https://sifted.eu/articles/revolut-money-laundering-report-denies/)** · Sifted · Dec 7
+- **[Shravin Bharti Mittal-founded Unbound raises $200M in Fund III](https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii)** · YourStory · Dec 7
+- **[Accenture fires Americas CEO for employee relationship, Manish Sharma to take over the role](https://yourstory.com/2026/12/accenture-fires-americas-ceo-for-employee-relationship-manish-sharma)** · YourStory · Dec 7
 
 ## In the listening room
 
-- **[What Actually Makes a Startup Defensible? | Andrey Fradkin](https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA)** · a16z Podcast · 50 min
-- **[PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3)** · How I Built This · 79 min
-- **[20VC: Why It's BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap](https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap)** · The Twenty Minute VC · 63 min
-- **[Coding is solved—now what do we do? | Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)** · Lenny's Podcast
-- **[Why the Road to Rosie Starts With a Vacuum | Matic](https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW)** · a16z Podcast · 18 min
+- **[20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case & Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson)** · The Twenty Minute VC · 86 min
+- **[🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice](https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches)** · Lenny's Podcast
+- **[How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)](https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built)** · Lenny's Podcast
+- **[Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W)** · a16z Podcast · 23 min
+- **[523. Segments and Opportunities in Cyber, The Collapse in Time to Exploit, New Threat Vectors, and Why the Exit Market Has Expanded for Security (Joydeep Bhattacharyya)](https://fullratchet.net/joydeep-bhattacharyya)** · The Full Ratchet · 42 min
 
 ---
 *Assembled from the [Wonderland wire](https://wonderland-venture-intelligence.vercel.app/track.html) and [Airwaves](https://wonderland-venture-intelligence.vercel.app/listen.html). For information only — not investment advice.*
