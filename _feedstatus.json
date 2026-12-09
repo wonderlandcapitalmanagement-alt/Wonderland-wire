@@ -7,7 +7,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 13,
+    "new": 12,
     "via": "direct"
   },
   {
@@ -18,7 +18,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 2,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -40,7 +40,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 3,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -51,7 +51,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 4,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -62,7 +62,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 17,
+    "new": 11,
     "via": "direct"
   },
   {
@@ -84,7 +84,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -95,7 +95,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 4,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -106,18 +106,18 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 3,
+    "new": 0,
     "via": "direct"
   },
   {
     "name": "Tech.eu",
     "kind": "press",
     "url": "https://tech.eu/feed/",
-    "status": 200,
-    "bozo": 0,
-    "error": null,
-    "entries": 20,
-    "new": 20,
+    "status": 403,
+    "bozo": 1,
+    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "entries": 0,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -139,19 +139,18 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 4,
+    "new": 1,
     "via": "direct"
   },
   {
     "name": "MENAbytes",
     "kind": "press",
     "url": "https://www.menabytes.com/feed/",
-    "status": 202,
-    "bozo": 1,
-    "error": "<unknown>:2:119: not well-formed (invalid token)",
+    "status": null,
+    "bozo": 0,
+    "error": "EXC Remote end closed connection without response",
     "entries": 0,
-    "new": 0,
-    "via": "direct"
+    "new": 0
   },
   {
     "name": "StartupScene ME",
@@ -183,7 +182,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 20,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -194,7 +193,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 17,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -227,7 +226,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -238,7 +237,7 @@
     "bozo": 0,
     "error": null,
     "entries": 36,
-    "new": 8,
+    "new": 13,
     "via": "direct"
   },
   {
@@ -249,7 +248,7 @@
     "bozo": 0,
     "error": null,
     "entries": 50,
-    "new": 2,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -267,9 +266,9 @@
     "name": "KrASIA",
     "kind": "press",
     "url": "https://kr-asia.com/feed",
-    "status": 404,
+    "status": 200,
     "bozo": 1,
-    "error": "<unknown>:2:64993: not well-formed (invalid token)",
+    "error": "<unknown>:2:88009: unbound prefix",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -282,7 +281,7 @@
     "bozo": 0,
     "error": null,
     "entries": 2000,
-    "new": 6,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -293,7 +292,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -304,7 +303,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -315,7 +314,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -326,7 +325,7 @@
     "bozo": 0,
     "error": null,
     "entries": 100,
-    "new": 2,
+    "new": 10,
     "via": "direct"
   },
   {
@@ -337,7 +336,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -370,7 +369,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 5,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -425,7 +424,7 @@
     "bozo": 0,
     "error": null,
     "entries": 4,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -458,7 +457,7 @@
     "bozo": 1,
     "error": "<unknown>:43:5: not well-formed (invalid token)",
     "entries": 1,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -469,7 +468,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 1,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -491,18 +490,18 @@
     "bozo": 0,
     "error": null,
     "entries": 2,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
     "name": "Clouded Judgement",
     "kind": "gp",
     "url": "https://cloudedjudgement.substack.com/feed",
-    "status": 200,
-    "bozo": 0,
-    "error": null,
-    "entries": 20,
-    "new": 10,
+    "status": 403,
+    "bozo": 1,
+    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "entries": 0,
+    "new": 0,
     "via": "direct"
   },
   {
