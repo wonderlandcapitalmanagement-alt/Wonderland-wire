@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-11T05:00:12.054661+00:00",
+  "updated": "2026-12-11T22:40:00.868944+00:00",
   "items": [
+    {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "source": "Lenny's Podcast",
+      "host": "Lenny Rachitsky",
+      "category": "Founder & Operator",
+      "duration": "",
+      "published": "2026-12-11T19:15:38+00:00",
+      "audio": "https://api.substack.com/feed/podcast/228765430/502949ea158f6a73df8afb3d8329efc7.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "url": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "56 min",
+      "published": "2026-12-11T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Is Anthropic Trying to Be the Last Company Ever?",
       "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT7529606044.mp3",
@@ -14174,36 +14202,6 @@
         "Opinion"
       ],
       "summary": ""
-    },
-    {
-      "title": "Elon's Anthropic Deal, The Next AI Monopoly?, \"FDA for AI\" Panic, Trading the AI Boom",
-      "url": "https://allinchamathjason.libsyn.com/elons-anthropic-deal-the-next-ai-monopoly-fda-for-ai-panic-trading-the-ai-boom",
-      "source": "All-In",
-      "host": "Chamath, Sacks, Friedberg, Calacanis",
-      "category": "Deal & Macro",
-      "duration": "82 min",
-      "published": "2026-05-08T22:16:00+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "Funding",
-        "Policy"
-      ],
-      "summary": "The hosts dissect Elon Musk's deal involving Anthropic and speculate whether it signals the formation of a new AI monopoly, alongside regulatory anxiety around a proposed 'FDA for AI' oversight body. They also discuss strategies for trading the ongoing AI infrastructure boom, offering GPs a lens on both competitive and regulatory risk in the sector.",
-      "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E272_Ch.mp3?dest-id=1928300"
-    },
-    {
-      "title": "David Reich – Why the Bronze Age was an inflection point in human evolution",
-      "url": "https://www.dwarkesh.com/p/david-reich-2",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-05-08T16:38:22+00:00",
-      "topics": [
-        "Opinion"
-      ],
-      "summary": "David Reich discusses genetic and archaeological evidence suggesting the Bronze Age marked a major turning point in human biological and cultural evolution. While outside typical VC subject matter, it reflects the podcast's broader interest in long-run historical inflection points relevant to thinking about technological change.",
-      "audio": "https://api.substack.com/feed/podcast/196892360/c03625a044a70e5f333cd67b0c06c1e7.mp3"
     }
   ]
 }
