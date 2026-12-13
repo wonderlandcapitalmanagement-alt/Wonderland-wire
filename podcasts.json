@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-13T05:46:25.322821+00:00",
+  "updated": "2026-12-13T20:36:45.368679+00:00",
   "items": [
+    {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "source": "Lenny's Podcast",
+      "host": "Lenny Rachitsky",
+      "category": "Founder & Operator",
+      "duration": "",
+      "published": "2026-12-13T13:31:59+00:00",
+      "audio": "https://api.substack.com/feed/podcast/227884920/0d92a51fd7ca04f435157f2cf679c69d.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "url": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "69 min",
+      "published": "2026-12-13T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f0eb9f18-043c-43a9-8e7b-3adede396e61/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f0eb9f18-043c-43a9-8e7b-3adede396e61&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
       "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
@@ -14166,36 +14194,6 @@
         "Opinion"
       ],
       "summary": ""
-    },
-    {
-      "title": "Marc Andreessen on Builder Culture in the Age of AI",
-      "url": "https://a16z.simplecast.com/episodes/marc-andreessen-on-builder-culture-in-the-age-of-ai-oE9pV1uI",
-      "source": "a16z Podcast",
-      "host": "Andreessen Horowitz",
-      "category": "GP / Firm",
-      "duration": "64 min",
-      "published": "2026-05-11T10:22:39+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "Opinion"
-      ],
-      "summary": "Marc Andreessen discusses how AI is reshaping what it means to build companies and products, touching on culture, talent, and incentives for founders. The discussion matters to investors trying to calibrate how venture strategy should adapt as AI changes engineering and go-to-market norms."
-    },
-    {
-      "title": "508. Maintaining U.S. Dominance, Navigating Defense Tech, Prime Obsolence, and Why Your Startup is Likely DOA (Steve Blank)",
-      "url": "https://fullratchet.net/steve-blank",
-      "source": "The Full Ratchet",
-      "host": "Nick Moran",
-      "category": "GP / Firm",
-      "duration": "57 min",
-      "published": "2026-05-11T08:08:56+00:00",
-      "topics": [
-        "Policy",
-        "AI & Deep Tech",
-        "Opinion"
-      ],
-      "summary": "Steve Blank discusses the challenges of sustaining U.S. technological and defense leadership, critiquing legacy prime contractors and the incentives shaping defense tech startups. He also warns that many startups are structurally unlikely to succeed, a sobering point for GPs evaluating dual-use and deep tech bets.",
-      "audio": "https://traffic.libsyn.com/secure/fullratchet/Steve_Blank_Full_Audio_Episode.mp3?dest-id=204448"
     }
   ]
 }
