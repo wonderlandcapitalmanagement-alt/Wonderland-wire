@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T23:39:16.870327+00:00",
+  "updated": "2026-12-17T03:53:41.675159+00:00",
   "items": [
+    {
+      "title": "Software Will Be Built for Agents, Not People | E2376",
+      "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT8031228363.mp3",
+      "source": "This Week in Startups",
+      "host": "Jason Calacanis",
+      "category": "Interview & News",
+      "duration": "89 min",
+      "published": "2026-12-17T00:45:00+00:00",
+      "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT8031228363.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
       "url": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
@@ -14174,20 +14188,6 @@
       ],
       "summary": "Eric Jang walks through the technical foundations of building a system like AlphaGo, offering insight into reinforcement learning architecture from first principles. The conversation gives investors a grounded view of what it actually takes to reproduce landmark AI breakthroughs.",
       "audio": "https://api.substack.com/feed/podcast/197852876/67d1346b253e5834d07b4510c3fc98b9.mp3"
-    },
-    {
-      "title": "Ben Horowitz - \"Your ONLY job is Right Product, Right Time\"",
-      "url": "https://a16z.simplecast.com/episodes/ben-horowitz-your-only-job-is-right-product-right-time-PYh1Iyev",
-      "source": "a16z Podcast",
-      "host": "Andreessen Horowitz",
-      "category": "GP / Firm",
-      "duration": "18 min",
-      "published": "2026-05-14T10:00:00+00:00",
-      "topics": [
-        "Opinion",
-        "People"
-      ],
-      "summary": "a16z co-founder Ben Horowitz shares his view that startup success hinges primarily on timing and product fit rather than execution alone. The conversation likely draws on portfolio company examples to illustrate how market timing shapes outcomes. Useful framing for GPs evaluating founder pitches and market entry timing."
     }
   ]
 }
