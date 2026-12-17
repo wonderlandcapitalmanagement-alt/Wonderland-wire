@@ -7,7 +7,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 1,
+    "new": 17,
     "via": "direct"
   },
   {
@@ -18,16 +18,16 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
     "name": "PitchBook News",
     "kind": "press",
     "url": "https://pitchbook.com/news/rss",
-    "status": 403,
+    "status": 404,
     "bozo": 1,
-    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "error": "<unknown>:10:81: not well-formed (invalid token)",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -40,7 +40,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 4,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -51,7 +51,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -62,7 +62,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 1,
+    "new": 18,
     "via": "direct"
   },
   {
@@ -84,18 +84,18 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 3,
+    "new": 0,
     "via": "direct"
   },
   {
     "name": "SaaStr",
     "kind": "press",
     "url": "https://www.saastr.com/feed/",
-    "status": 200,
-    "bozo": 0,
-    "error": null,
-    "entries": 10,
-    "new": 2,
+    "status": 403,
+    "bozo": 1,
+    "error": "<unknown>:2:39: junk after document element",
+    "entries": 0,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -106,7 +106,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 3,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -139,7 +139,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -167,9 +167,9 @@
     "name": "MAGNiTT",
     "kind": "press",
     "url": "https://magnitt.com/news/rss",
-    "status": 403,
+    "status": 200,
     "bozo": 1,
-    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "error": "<unknown>:11:33: not well-formed (invalid token)",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -182,7 +182,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 8,
+    "new": 13,
     "via": "direct"
   },
   {
@@ -193,16 +193,16 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 11,
+    "new": 4,
     "via": "direct"
   },
   {
     "name": "VCCircle",
     "kind": "press",
     "url": "https://www.vccircle.com/rss",
-    "status": 404,
+    "status": 502,
     "bozo": 1,
-    "error": "<unknown>:2:808: not well-formed (invalid token)",
+    "error": "<unknown>:7:2: mismatched tag",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -237,7 +237,7 @@
     "bozo": 0,
     "error": null,
     "entries": 36,
-    "new": 9,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -248,7 +248,7 @@
     "bozo": 0,
     "error": null,
     "entries": 50,
-    "new": 2,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -281,7 +281,7 @@
     "bozo": 0,
     "error": null,
     "entries": 2000,
-    "new": 6,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -303,7 +303,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -325,7 +325,7 @@
     "bozo": 0,
     "error": null,
     "entries": 100,
-    "new": 6,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -336,7 +336,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 10,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -369,7 +369,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 3,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -400,7 +400,7 @@
     "url": "https://www.bvp.com/rss.xml",
     "status": 404,
     "bozo": 1,
-    "error": "<unknown>:2:37782: junk after document element",
+    "error": "<unknown>:2:37825: junk after document element",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -411,7 +411,7 @@
     "url": "https://medium.com/greylock/feed",
     "status": 200,
     "bozo": 1,
-    "error": "<unknown>:2:17146: not well-formed (invalid token)",
+    "error": "<unknown>:2:18298: not well-formed (invalid token)",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -457,7 +457,7 @@
     "bozo": 1,
     "error": "<unknown>:43:5: not well-formed (invalid token)",
     "entries": 1,
-    "new": 0,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -468,7 +468,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 3,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -512,7 +512,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 3,
+    "new": 5,
     "via": "direct"
   }
 ]
