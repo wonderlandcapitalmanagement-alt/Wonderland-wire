@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T04:34:18.138212+00:00",
+  "updated": "2026-12-18T11:46:30.877895+00:00",
   "items": [
+    {
+      "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+      "url": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "50 min",
+      "published": "2026-12-18T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "OpenAI Just Gave Your Boss A Way To REPLACE You | TWiAI 44",
       "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT9452970361.mp3",
@@ -14167,21 +14181,6 @@
       ],
       "summary": "A technical dive into the engineering realities of pretraining large models, covering parallelism strategies and the lessons learned from runs that didn't go as planned. Useful for investors trying to understand the operational cost curve and risk profile behind frontier model development.",
       "audio": "https://substack-post-media.s3.amazonaws.com/public/images/c8ed868d-6197-4209-9d77-1b7513f1c1ae_1264x694.png"
-    },
-    {
-      "title": "RLVR might be disproportionately bad at science",
-      "url": "https://www.dwarkesh.com/p/rlvr-might-be-disproportionately",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-05-16T19:00:59+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "Opinion"
-      ],
-      "summary": "This episode examines whether reinforcement learning from verifiable rewards has structural weaknesses when applied to open-ended scientific discovery versus narrower tasks. It's a useful lens for GPs evaluating claims about AI-accelerated R&D and where current techniques may fall short.",
-      "audio": "https://substack-post-media.s3.amazonaws.com/public/images/a224a528-8ab3-4269-ab6f-e38c6fbeab1f_960x822.jpeg"
     }
   ]
 }
