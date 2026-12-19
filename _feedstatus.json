@@ -7,7 +7,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 5,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -62,7 +62,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 12,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -95,7 +95,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -128,7 +128,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 10,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -182,7 +182,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 1,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -193,7 +193,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 1,
+    "new": 8,
     "via": "direct"
   },
   {
@@ -237,7 +237,7 @@
     "bozo": 0,
     "error": null,
     "entries": 36,
-    "new": 7,
+    "new": 11,
     "via": "direct"
   },
   {
@@ -325,7 +325,7 @@
     "bozo": 0,
     "error": null,
     "entries": 100,
-    "new": 2,
+    "new": 9,
     "via": "direct"
   },
   {
@@ -336,17 +336,17 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 0,
+    "new": 2,
     "via": "direct"
   },
   {
     "name": "LAVCA",
     "kind": "press",
     "url": "https://www.lavca.org/feed/",
-    "status": 403,
-    "bozo": 1,
-    "error": "<unknown>:2:39: junk after document element",
-    "entries": 0,
+    "status": 200,
+    "bozo": 0,
+    "error": null,
+    "entries": 10,
     "new": 0,
     "via": "direct"
   },
@@ -369,7 +369,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -424,7 +424,7 @@
     "bozo": 0,
     "error": null,
     "entries": 4,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -468,7 +468,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -512,7 +512,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 3,
+    "new": 7,
     "via": "direct"
   }
 ]
