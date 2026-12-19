@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-18T21:26:25.750151+00:00",
+  "updated": "2026-12-19T03:03:48.943184+00:00",
   "items": [
+    {
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "url": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "source": "All-In",
+      "host": "Chamath, Sacks, Friedberg, Calacanis",
+      "category": "Deal & Macro",
+      "duration": "77 min",
+      "published": "2026-12-19T00:45:00+00:00",
+      "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Amazon Should Be 2% Less Profitable and Treat Drivers Better | E2377",
+      "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT6922103645.mp3",
+      "source": "This Week in Startups",
+      "host": "Jason Calacanis",
+      "category": "Interview & News",
+      "duration": "69 min",
+      "published": "2026-12-19T00:00:00+00:00",
+      "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/LTANT6922103645.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
       "url": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO",
@@ -14152,35 +14180,6 @@
       "summary": "An examination of Vanguard's rise as one of the world's largest asset managers and its unique mutual ownership structure. The company's approach to institutional investing and fee structure provides valuable lessons for fund managers thinking about long-term capital stewardship and LP alignment.",
       "category": "Interview & News",
       "audio": "https://pscrb.fm/rss/p/media.transistor.fm/ee9d0817/c12627bd.mp3"
-    },
-    {
-      "title": "The mistake of conflating intelligence and power",
-      "url": "https://www.dwarkesh.com/p/the-mistake-of-conflating-intelligence",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-05-16T19:04:16+00:00",
-      "topics": [
-        "Opinion",
-        "AI & Deep Tech"
-      ],
-      "summary": "This episode explores a philosophical argument about why equating raw intelligence with power or control is a conceptual error, with implications for how we forecast AI's societal and economic trajectory. It's a think-piece style discussion relevant to investors trying to reason clearly about long-term AI risk and capability narratives.",
-      "audio": "https://substack-post-media.s3.amazonaws.com/public/images/bd67ed7a-9e42-4d03-8978-11c7b322d5ad_300x168.jpeg"
-    },
-    {
-      "title": "Notes on pretraining parallelisms and failed training runs.",
-      "url": "https://www.dwarkesh.com/p/notes-on-pretraining-parallelisms",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-05-16T19:01:16+00:00",
-      "topics": [
-        "AI & Deep Tech"
-      ],
-      "summary": "A technical dive into the engineering realities of pretraining large models, covering parallelism strategies and the lessons learned from runs that didn't go as planned. Useful for investors trying to understand the operational cost curve and risk profile behind frontier model development.",
-      "audio": "https://substack-post-media.s3.amazonaws.com/public/images/c8ed868d-6197-4209-9d77-1b7513f1c1ae_1264x694.png"
     }
   ]
 }
