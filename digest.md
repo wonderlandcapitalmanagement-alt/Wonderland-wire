@@ -1,27 +1,27 @@
-# The Wonderland Brief — week of 2026-12-14
+# The Wonderland Brief — week of 2026-12-21
 
 *What moved in venture this week — headlines and conversations worth your attention, from the Wonderland wire.*
 
 ## On the wire
 
-- **[20 largest exits in Japan](https://www.techinasia.com/20-largest-exits-japan)** · Tech in Asia · Dec 14
-- **[Mulheres impactam o futuro da tecnologia no Brasil. Alguma dúvida?](https://startupi.com.br/mulheres-na-tecnologia-no-brasil-vantagem-competitiva/)** · Startupi · Dec 14
-- **[Do ecocardiograma via 5G no Piauí ao data center com IA: o Funttel injeta R$ 1,43 bilhão e redesenha o mapa da inovação digital no Brasil](https://startupi.com.br/funttel-inovacao-telecomunicacoes-5g-data-centers/)** · Startupi · Dec 14
-- **[UnionPay links QR network to Hong Kong FPS for 40+ markets](https://www.techinasia.com/indonesia-china-launch-crossborder-qr-payments-alipay)** · Tech in Asia · Dec 14
-- **[Why a Kashmir founder is struggling to hire despite offering Rs 1.2 lakh/month](https://yourstory.com/2026/12/why-a-kashmir-founder-is-struggling-to-hire-despite-offering-rs-12-lakhmonth)** · YourStory · Dec 14
-- **[Constl raises $60M in equity from 360 One Asset](https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset)** · YourStory · Dec 14
-- **[Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing](https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/)** · Inc42 · Dec 14
-- **[Exclusive: Former Swiggy Executives Raise $2 Mn For Fitness Startup FreeFly](https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/)** · Inc42 · Dec 14
-- **[SenseTime releases Realita avatar model with live motion control](https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/)** · TechNode · Dec 14
-- **[ByteDance reportedly readies Seedance 2.6 with longer video generation](https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/)** · TechNode · Dec 14
+- **[Germany’s Partex.AI acquires Jordanian healthtech Altibbi](https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi)** · Wamda · Dec 21
+- **[Quando o Enamed faz sentido](https://startupi.com.br/quando-o-enamed-faz-sentido/)** · Startupi · Dec 21
+- **[These are the most active investors in India’s startups](https://www.techinasia.com/active-investors-indias-startups)** · Tech in Asia · Dec 21
+- **[What re-building WazirX looked like for its founder in 2026](https://yourstory.com/2026/12/what-re-building-wazirx-looked-like-for-its-founder-in-2026)** · YourStory · Dec 21
+- **[Inside Zurich's robotics revolution](https://sifted.eu/articles/inside-zurichs-robotics-revolution/)** · Sifted · Dec 21
+- **[Bitget wins Austrian approval to expand across EU markets](https://www.techinasia.com/bitget-stop-crypto-trading-services-japan-users)** · Tech in Asia · Dec 21
+- **[Crypto exploits doubled as open-weight AI models spread, Chainalysis finds](https://e27.co/crypto-exploits-doubled-as-open-weight-ai-models-spread-chainalysis-finds-20261221/)** · e27 · Dec 21
+- **[European tech weekly recap: Over €1.8B invested across 85+ deals](https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/)** · Tech.eu · Dec 21
+- **[GoHacking e Venturus firmam parceria para preparar empresas contra riscos da computação quântica](https://startupi.com.br/gohacking-venturus-preparam-empresas-riscos-computacao-quantica/)** · Startupi · Dec 21
+- **[Startup news and updates: daily roundup (December 21, 2026)](https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-21-2026)** · YourStory · Dec 21
 
 ## In the listening room
 
-- **[Zynga: Mark Pincus. How FarmVille took over Facebook](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3)** · How I Built This · 83 min
-- **[20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund | Why Tripling Revenue Is No Longer Enough | Why Tranched Rounds are a Ponzi Scheme | Are Moats Dead in AI & Is Kingmaking Real with Peter Specht](https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht)** · The Twenty Minute VC · 57 min
-- **[A grounding conversation on what AI is not changing | Jeff Patton](https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what)** · Lenny's Podcast
-- **[The Five Worlds of Computing | Tim Roughgarden on P vs. NP](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU)** · a16z Podcast · 69 min
-- **[🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more](https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater)** · Lenny's Podcast
+- **[Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3)** · How I Built This · 84 min
+- **[The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji](https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m)** · a16z Podcast · 79 min
+- **[🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more](https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated)** · Lenny's Podcast
+- **[Martin Casado: Go Find the Frontier | Dialectic](https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g)** · a16z Podcast · 119 min
+- **[Suno’s CEO Mikey Shulman and DJ Jazzy Jeff on the future of music](https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/06eece87-34c2-41f2-ba9d-80881393a846.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c)** · Masters of Scale · 22 min
 
 ---
 *Assembled from the [Wonderland wire](https://wonderland-venture-intelligence.vercel.app/track.html) and [Airwaves](https://wonderland-venture-intelligence.vercel.app/listen.html). For information only — not investment advice.*
