@@ -1,6 +1,929 @@
 {
-  "updated": "2026-12-22T02:28:13.454661+00:00",
+  "updated": "2026-12-22T09:41:10.479120+00:00",
   "items": [
+    {
+      "title": "DeepSeek model tops US startup’s AI cyberattack benchmark",
+      "url": "https://www.techinasia.com/deepseeks-new-ai-disabled-shutdown-software-in-39-of-tests",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T09:09:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "These are the most active investors in Japan’s startups",
+      "url": "https://www.techinasia.com/active-investors-japans-startups",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T09:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "IA e o futuro do trabalho: os desafios de governança, liderança e produtividade para 2027",
+      "url": "https://startupi.com.br/ia-e-o-futuro-do-trabalho-o-que-empresas-precisam-repensar-2027/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T09:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A IA barateou o software — e virou o talento executivo no ativo mais disputado do ecossistema brasileiro de startups",
+      "url": "https://startupi.com.br/startups-disputam-executivos-foco-execucao-governanca/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T09:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A91 Partners Invests ₹250 Cr In Bergner India",
+      "url": "https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T08:58:54+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+      "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+      "source": "EU-Startups",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T08:51:12+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
+      "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T08:38:55+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Scaler to invest Rs 3,000 Cr over 30 years in AI education, research",
+      "url": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T08:16:58+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Triton Investment Advisors closes Fund II at Rs 275 Cr",
+      "url": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T08:01:07+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Travellers skipped its WhatsApp chatbot. Now Atli AI is selling data through a hostel chain",
+      "url": "https://e27.co/travellers-skipped-its-whatsapp-chatbot-now-atli-ai-is-selling-data-through-a-hostel-chain-20261222/",
+      "source": "e27",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T08:00:28+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países",
+      "url": "https://startupi.com.br/befit-chega-ao-wellhub-treino-de-forca-com-ia/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:59:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Granto Seguros conquista 1º lugar na categoria Insurtech do Ranking 100 Open Startups 2026",
+      "url": "https://startupi.com.br/granto-seguros-1-lugar-ranking-100-open-startups-insurtech/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:58:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "O fim de ano chegou junto com a escala 5×2, e agora?",
+      "url": "https://startupi.com.br/o-fim-de-ano-chegou-junto-com-a-escala-5x2-e-agora/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:58:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Conectividade industrial: quando usar fibra, Wi-Fi, 5G ou satélites LEO?",
+      "url": "https://startupi.com.br/conectividade-industrial-quando-usar-fibra-wi-fi-5g-ou-satelites-leo/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:58:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Real Seguro Viagem mira crescimento de 50% até 2029 com expansão de viagens internacionais",
+      "url": "https://startupi.com.br/real-seguro-viagem-mira-crescimento-de-50-ate-2029-com-expansao-de-viagens-internacionais/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:57:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Compliance em 2027: Sua empresa consegue provar que o programa de integridade funciona?",
+      "url": "https://startupi.com.br/compliance-em-2027-sua-empresa-consegue-provar-que-o-programa-de-integridade-funciona/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:57:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Intel wins up to $22b in potential China AI chip deals",
+      "url": "https://www.techinasia.com/intel-broadcom-warn-financing-constrain-ai-growth",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T07:51:56+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
+      "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:50:55+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T07:36:41+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
+      "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:32:03+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Bergner India raises Rs 250 Cr from A91 Partners",
+      "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:30:10+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Red Balloon Aerospace to unveil India's largest private aerostat",
+      "url": "https://yourstory.com/2026/12/red-balloon-aerospace-to-unveil-indias-largest-private-aerostat",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:21:58+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Chandra can remain Tata Sons Chairman till next AGM",
+      "url": "https://yourstory.com/2026/12/chandra-can-remain-tata-sons-chairman-till-next-agm",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:05:23+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "AI diffusion to workforce readiness: Microsoft Elevate and SBI Foundation bring together BFSI leaders to build AI workforce",
+      "url": "https://yourstory.com/2026/12/microsoft-elevate-and-sbi-foundation-bfsi-leaders",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T07:05:16+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+      "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+      "source": "EU-Startups",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T07:00:43+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "AI tool helps merchants recover revenue lost to payment fraud",
+      "url": "https://www.techinasia.com/ai-tool-helps-merchants-recover-revenue-lost-payment-fraud",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T07:00:25+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Series SEA: Who’s investing in the region’s fintech startups?",
+      "url": "https://www.techinasia.com/top-sea-investors-fintech",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T07:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Asaas lança conector nativo de pagamentos no Lovable para quem cria software no Brasil",
+      "url": "https://startupi.com.br/asaas-lanca-conector-nativo-pagamentos-lovable-brasil/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "5 erros que startups devem evitar ao executar o planejamento estratégico do novo ano",
+      "url": "https://startupi.com.br/5-erros-que-startups-devem-evitar-ao-executar-o-planejamento-estrategico-do-novo-ano-2/",
+      "source": "Startupi",
+      "region": "LatAm",
+      "kind": "press",
+      "published": "2026-12-22T07:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Hair health startup Traya raises Rs 500 Cr from Verlinvest",
+      "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:55:22+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Former Xiaomi executive Wang Teng’s sleep tech startup ISHO to make global debut at CES 2027",
+      "url": "https://technode.com/2026/12/22/former-xiaomi-executive-wang-tengs-sleep-tech-startup-isho-to-make-global-debut-at-ces-2027/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:51:55+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Tencent opens Hy4.1 Flash beta, claiming better performance at one-twelfth the cost of Hy4",
+      "url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:51:37+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Xpeng opens L4 robotaxi service to the public in Guangzhou",
+      "url": "https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:51:20+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge",
+      "url": "https://technode.com/2026/12/22/dreame-reportedly-in-funding-talks-with-jd-com-as-robot-vacuum-shipments-plunge/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:50:38+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Xiaohongshu to launch crowdfunding platform for hardware startups and indie games in January",
+      "url": "https://technode.com/2026/12/22/xiaohongshu-to-launch-crowdfunding-platform-for-hardware-startups-and-indie-games-in-january/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:49:57+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "DeepSeek reportedly plans to charge consumers for the first time",
+      "url": "https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-for-the-first-time/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:49:40+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:49:23+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+      "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:42:21+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Razorpay’s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant",
+      "url": "https://inc42.com/features/razorpays-pre-ipo-year-when-ai-became-the-other-side-of-the-payments-giant/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:31:27+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+      "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:30:51+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "How IndiaShoppe Built A ₹1,297 Cr House Of Brands With Just One Distribution Network",
+      "url": "https://inc42.com/startups/how-indiashoppe-built-a-%e2%82%b91297-cr-house-of-brands-with-just-one-distribution-network/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:30:15+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei’s Ascend ecosystem",
+      "url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+      "source": "TechNode",
+      "region": "North Asia",
+      "kind": "press",
+      "published": "2026-12-22T06:20:12+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY",
+      "url": "https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T06:08:52+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T06:05:14+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+      "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+      "source": "EU-Startups",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T06:00:22+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T05:48:35+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The Missing Key In India’s Toy Story",
+      "url": "https://inc42.com/features/the-missing-key-in-indias-toy-story/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T05:30:46+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "LG Electronics deepens Google tie-up on in-car software",
+      "url": "https://www.techinasia.com/lg-electronics-logs-record-q1-revenue-profit-33",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T05:23:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "15 people in European tech who mattered in 2026",
+      "url": "https://sifted.eu/articles/people-who-mattered-2026/",
+      "source": "Sifted",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T05:00:48+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "17 AI manufacturing startups to watch, according to VCs",
+      "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
+      "source": "Sifted",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T05:00:42+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The investors behind Europe’s 2026 unicorns",
+      "url": "https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns/",
+      "source": "Sifted",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T05:00:34+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The most active robotics investors in Europe in 2026",
+      "url": "https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026/",
+      "source": "Sifted",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-22T05:00:13+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T04:53:09+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
+      "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T04:43:52+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The Christmas card with a $50 note tucked inside is making a comeback",
+      "url": "https://www.smartcompany.com.au/economy/christmas-card-with-50-note-tucked-inside-making-a-comeback/",
+      "source": "SmartCompany",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-22T04:37:45+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+      "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T04:32:41+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027",
+      "url": "https://www.smartcompany.com.au/partner-content/four-ways-creators-can-use-adobe-fireflys-image-and-video-ai-tools-in-2027/",
+      "source": "SmartCompany",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-22T04:32:30+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
+      "url": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T04:30:22+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Cyber crime is big business and small businesses are paying the price",
+      "url": "https://www.smartcompany.com.au/opinion/cyber-crime-is-big-business-small-businesses-paying-the-price/",
+      "source": "SmartCompany",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-22T04:23:56+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Moonshot unveils faster, lower-cost Kimi AI model",
+      "url": "https://www.techinasia.com/moonshot-ai-explores-k3-deals-microsoft-amazon-google",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T04:19:29+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "27 Southeast Asian AI startups to watch in 2027",
+      "url": "https://www.techinasia.com/visual-story/27-southeast-asian-ai-startups-watch-2027",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T04:00:32+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A list of fundraising startups from Asia and beyond (Updated)",
+      "url": "https://www.techinasia.com/visual-story/list-fundraising-startups-southeast-asia-india",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T04:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Pfizer and Evonik use this Singapore startup’s AI. Now it has US$2M to expand",
+      "url": "https://e27.co/pfizer-and-evonik-use-this-singapore-startups-ai-now-it-has-us2m-to-expand-20261222/",
+      "source": "e27",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T03:48:30+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T03:39:25+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Heartstead, heart led: How two Sydney founders are helping to solve Australia’s disability housing crisis",
+      "url": "https://www.startupdaily.net/partner-content/heartstead-disability-housing-marketplace-built-on-claude/",
+      "source": "Startup Daily",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-22T03:31:31+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Beyond protein cookies: How Gladful found its market in children’s tiffin boxes",
+      "url": "https://yourstory.com/2026/12/gladful-healthy-kids-tiffin-food-startup",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T03:30:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The first Singapore hire should solve a problem, not make a statement",
+      "url": "https://e27.co/the-first-singapore-hire-should-solve-a-problem-not-make-a-statement-20261217/",
+      "source": "e27",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T03:00:03+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes",
+      "url": "https://www.startupdaily.net/topic/funding/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/",
+      "source": "Startup Daily",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-22T02:41:54+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T02:39:45+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "AT&T pays $59m over breaches exposing customer records",
+      "url": "https://www.techinasia.com/verizon-ceo-sees-ai-replacing-large-share-support-tasks",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-22T02:35:50+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
+      "url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-22T02:31:58+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
     {
       "title": "Indians stuck with their SIPs through two flat years. Will they do it for a third in 2027?",
       "url": "https://the-ken.com/story/indians-stuck-with-their-sips-through-two-flat-years-will-they-do-it-for-a-third-in-2027/",
@@ -34,6 +957,19 @@
       "region": "Southeast Asia",
       "kind": "press",
       "published": "2026-12-22T02:23:14+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-22T02:18:16+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -10922,948 +11858,12 @@
       "summary": ""
     },
     {
-      "title": "ByteDance launches Seedance 2.6 with improved video editing and extension",
-      "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-16T08:42:54+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
-      "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T08:31:46+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Aktoria Robotics raises $6M in seed round led by Accel",
-      "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T08:18:33+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Yonder raises $50M in equity and debt to fuel European expansion",
-      "url": "https://tech.eu/2026/12/16/yonder-raises-50m-in-equity-and-debt-to-fuel-european-expansion/",
-      "source": "Tech.eu",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-16T08:06:27+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "BEO powers up with €44M to cut Europe's industrial electricity costs",
-      "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs/",
-      "source": "Tech.eu",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-16T08:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Escala 5×2 entra em vigor hoje, Brasil diverge no G20 e Ibovespa cai ao menor nível desde janeiro",
-      "url": "https://startupi.com.br/escala-5x2-entra-em-vigor-hoje-brasil-diverge-no-g20-e-ibovespa-cai-ao-menor-nivel-desde-janeiro/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T08:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Planejamento empresarial para 2027: cinco pontos que as empresas precisam revisar antes de fechar o ano",
-      "url": "https://startupi.com.br/planejamento-empresarial-para-2027-cinco-pontos-que-as-empresas-precisam-revisar-antes-de-fechar-o-ano/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T07:57:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T07:54:04+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "ByteDance debuts Seedance 2.6 alongside new AI models",
-      "url": "https://www.techinasia.com/bytedances-doubao-ai-model-usage-rises-over-10x",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:48:04+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Nykaa acquires 55% stake in Deepika Padukone’s startup for Rs 40.4 Cr",
-      "url": "https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T07:37:45+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Alibaba’s latest AI release adds to the global race for world models",
-      "url": "https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:33:24+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Tinder launches Events in India, partners with District to help singles meet offline",
-      "url": "https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T07:25:54+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Indonesian cloud firm Biznet Gio restores services after attack",
-      "url": "https://www.techinasia.com/chip-curbs-turn-asias-pain-americas-gain",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:22:08+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "UMC, Singapore’s Silicon Box team up on AI chip packaging",
-      "url": "https://www.techinasia.com/whats-stopping-asias-chip-makers-nvidia",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:18:52+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Oyo parent Prism’s $360m IPO fully subscribes on final day",
-      "url": "https://www.techinasia.com/oyo-parent-prism-nod-raise-742m-share-issue",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:17:37+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
-      "url": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T07:07:07+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Crescer com critério: governança como motor de aquisições que geram valor",
-      "url": "https://startupi.com.br/crescer-com-criterio-governanca-como-motor-de-aquisicoes-que-geram-valor/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T07:05:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Automating student housing across Asia",
-      "url": "https://www.techinasia.com/automating-student-housing-asia",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:00:25+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "IZICASH lança antecipação de recebíveis de cartão para supermercados e projeta movimentar R$ 1 bilhão em 2027",
-      "url": "https://startupi.com.br/izicash-lanca-antecipacao-recebiveis-cartao-supermercados-2027/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T07:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Empreender é saber escolher onde estar",
-      "url": "https://startupi.com.br/empreender-e-saber-escolher-onde-estar/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T07:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Thailand’s top-funded tech players in the last decade",
-      "url": "https://www.techinasia.com/visual-story/thailands-topfunded-tech-firms-10-years",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T07:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Livro analisa o impacto da IA agêntica nos serviços profissionais",
-      "url": "https://startupi.com.br/livro-executivo-cadastra-ia-agentica-servicos-profissionais/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T06:59:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Skip fatura alto em 2026 com Copa do Mundo e agora mira Mundial Feminino",
-      "url": "https://startupi.com.br/skip-fatura-34-5-milhoes-2026-diogo-defante-copa-creators/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T06:59:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Ontellect lança plataforma de memória digital para personalizar respostas de inteligência artificial",
-      "url": "https://startupi.com.br/ontellect-cria-mente-digital-personalizar-respostas-ia/",
-      "source": "Startupi",
-      "region": "LatAm",
-      "kind": "press",
-      "published": "2026-12-16T06:58:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
-      "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T06:46:46+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T06:45:18+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "2026 at e27: The year Southeast Asia’s tech ecosystem got honest",
-      "url": "https://e27.co/2026-at-e27-the-year-southeast-asias-tech-ecosystem-got-honest-20261216/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T06:36:44+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "How Leverage Edu Is Using AI To Overhaul The Talent Mobility Business",
-      "url": "https://inc42.com/startups/how-leverage-edu-is-using-ai-to-overhaul-the-talent-mobility-business/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T06:29:40+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
-      "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T06:27:58+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "miHoYo’s first AI game Whispers from the Star closes after 16 months as AI gaming faces challenges",
-      "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-16T06:07:19+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Google is helping developers build better in-app ad experiences",
-      "url": "https://www.techinasia.com/google-helping-developers-build-inapp-ad-experiences",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T06:00:35+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
-      "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T05:50:01+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "GrowthCap Ventures Launches ₹1,000 Cr Fund II To Back Deeptech, AI & Fintech Startups",
-      "url": "https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T05:40:38+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Former Peak XV trio launch Mettle Capital with $335M fund",
-      "url": "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T05:36:58+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "AI Startups Bet Beyond The Core",
-      "url": "https://inc42.com/features/ai-startups-bet-beyond-the-core/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T05:30:22+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin downward trends: Macro pressure, ETF outflows liquidations, and treasury companies uncertainties",
-      "url": "https://e27.co/bitcoin-downward-trends-macro-pressure-etf-outflows-liquidations-and-treasury-companies-uncertainties-20261216/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T05:16:33+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The DeepMind ethos reshaping London's tech scene",
-      "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
-      "source": "Sifted",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-16T05:00:37+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The corporates that made their first bets on European tech in 2026",
-      "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
-      "source": "Sifted",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-16T05:00:29+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
-      "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
-      "source": "Sifted",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-16T05:00:15+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "GAMING: What Australia’s games industry thinks about Grand Theft Auto VI",
-      "url": "https://www.startupdaily.net/after-hours/gaming/gaming-what-australias-games-industry-thinks-about-grand-theft-auto-vi/",
-      "source": "Startup Daily",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-16T05:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T04:54:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T04:43:43+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "InCred Holdings Shares List At 0.77% Discount On BSE",
-      "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T04:41:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Why diners pulled up a chair at supper clubs in 2026",
-      "url": "https://yourstory.com/2026/12/why-diners-pulled-up-a-chair-at-supper-clubs-in-2026",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T04:37:24+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr",
-      "url": "https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T04:35:33+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Indian EV power electronics startup Dynolt raises $5m",
-      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T04:30:21+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Can comics make complex ideas easier to understand?",
-      "url": "https://e27.co/can-comics-make-complex-ideas-easier-to-understand-20261214/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T04:00:29+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Microsoft to hike Azure prices by up to 17% in Europe, Asia",
-      "url": "https://www.techinasia.com/microsoft-winds-oracle-ai-deal-nvidia-chips",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T04:00:07+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Compute, customers, and policy: What India’s AI startups need to grow",
-      "url": "https://yourstory.com/2026/12/compute-customers-policy-ai-indias-startups-need-grow",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T04:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Jensen Huang discloses more affairs, scrutiny mounts over Nvidia comeback: Reports",
-      "url": "https://yourstory.com/2026/12/jensen-huang-more-affairs-nvidia-comeback-reports",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T03:55:12+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "MacKenzie Scott donates $1B to Feeding America",
-      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T03:48:44+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T03:48:24+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Nvidia shares slide as Jensen Huang admits more affairs",
-      "url": "https://www.techinasia.com/nvidia-shareholder-sues-board-jensen-huangs-reinstatement",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T03:46:02+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Nvidia’s Nemotron 3.5 Decision targets faster AI agents",
-      "url": "https://www.techinasia.com/nvidia-openai-microsoft-form-group-connect-ai-agents",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T03:45:06+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T03:42:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Visa reports rising AI Builder activity across Asia Pacific",
-      "url": "https://www.techinasia.com/visa-opens-global-hubs-singapore-ai-stablecoins",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T03:40:29+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
-      "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T03:30:16+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI says agentic tools drive 65% of APAC AI output",
-      "url": "https://www.techinasia.com/openai-unveils-gpt63-astra-longerrunning-task-abilities",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T03:30:03+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T03:26:39+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The art of shopping? CJ Hendry brings her colourful blooms to Melbourne in 14-city tour",
-      "url": "https://www.smartcompany.com.au/retail/cj-hendry-flower-shop-colourful-blooms-melbourne-4-city-tour/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-16T03:17:04+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The product is the influencer: What Vaseline’s best posts say about winning on social",
-      "url": "https://e27.co/the-product-is-the-influencer-what-vaselines-best-posts-say-about-winning-on-social-20261214/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T03:00:40+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More",
-      "url": "https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T02:30:42+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "This founder is building a nuclear startup. Even Adani and Reliance can’t get what he needs",
       "url": "https://the-ken.com/story/this-founder-is-building-a-nuclear-startup-even-adani-and-reliance-cant-get-what-he-needs/",
       "source": "The Ken",
       "region": "India",
       "kind": "press",
       "published": "2026-12-16T02:30:27+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Neural Notes’ five AI startups to watch in 2027",
-      "url": "https://www.smartcompany.com.au/artificial-intelligence/neural-notes-five-ai-startups-to-watch-in-2027/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-16T02:30:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Universal Store confirms data breach involving customers and employees",
-      "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-16T02:01:27+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Tesla’s real advantage in robots may begin after production starts",
-      "url": "https://e27.co/teslas-real-advantage-in-robots-may-begin-after-production-starts-20261215/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T02:00:54+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Can Singapore keep Sea’s GPUs busy?",
-      "url": "https://www.techinasia.com/can-singapore-keep-seas-gpus-busy",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T02:00:17+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
-      "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-16T02:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "These funds have not invested in SEA in the past year",
-      "url": "https://www.techinasia.com/funds-have-not-invested-in-sea-12-months",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T02:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "TikTok US faces scrutiny over ByteDance’s influence",
-      "url": "https://www.techinasia.com/tiktoks-unit-seeks-multiple-gigawatts-computing-power",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T01:57:46+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-16T01:42:12+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Greenoaks leads $200m round in AI testing startup Irregular",
-      "url": "https://www.techinasia.com/googles-gemini-hacked-3-companies-security-tests",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T01:38:19+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Qualcomm acquires Stellantis’ self-driving unit aiMotive",
-      "url": "https://www.techinasia.com/qualcomm-q3-revenue-falls-4-auto-chip-sales-jump-61",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-16T01:25:59+00:00",
       "topics": [
         "Market & Data"
       ],
