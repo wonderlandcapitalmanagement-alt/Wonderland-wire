@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-23T09:22:15.882010+00:00",
+  "updated": "2026-12-23T18:24:42.921568+00:00",
   "items": [
+    {
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "source": "Lenny's Podcast",
+      "host": "Lenny Rachitsky",
+      "category": "Founder & Operator",
+      "duration": "",
+      "published": "2026-12-23T13:02:43+00:00",
+      "audio": "https://api.substack.com/feed/podcast/229623393/dca0d69b767699892c65a99fd316d684.mp3",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "url": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "78 min",
+      "published": "2026-12-23T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Replay - A 17 Time Midas Lister on Greatness, the $6T AI Teammate Market, Why AI Sovereignty Is Critical, and Who Wins the Battle Between Incumbents and Startups (Navin Chaddha)",
       "url": "https://fullratchet.net/replay-navin-chaddha",
@@ -14136,37 +14164,6 @@
         "Opinion"
       ],
       "summary": ""
-    },
-    {
-      "title": "SpaceX's $2T Case, Nvidia's Shock Selloff, America Turns on AI, Trump Pulls AI Order, Bond Crisis?",
-      "url": "https://allinchamathjason.libsyn.com/spacexs-2t-case-nvidias-shock-selloff-america-turns-on-ai-trump-pulls-ai-order-bond-crisis",
-      "source": "All-In",
-      "host": "Chamath, Sacks, Friedberg, Calacanis",
-      "category": "Deal & Macro",
-      "duration": "102 min",
-      "published": "2026-05-22T22:46:00+00:00",
-      "topics": [
-        "Market & Data",
-        "AI & Deep Tech",
-        "Policy"
-      ],
-      "summary": "The hosts debate SpaceX's staggering $2 trillion valuation case alongside a sudden Nvidia selloff that raises questions about AI infrastructure spending sustainability. They also examine shifting public sentiment on AI, a reversed Trump executive order on the technology, and mounting concerns over a potential bond market crisis affecting capital markets broadly.: relevant to investors tracking macro risk and AI valuation froth.",
-      "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E274_Ch.mp3?dest-id=1928300"
-    },
-    {
-      "title": "Reiner Pope – Chip design from the bottom up",
-      "url": "https://www.dwarkesh.com/p/reiner-pope-2",
-      "source": "Dwarkesh Podcast",
-      "host": "Dwarkesh Patel",
-      "category": "Interview & News",
-      "duration": "",
-      "published": "2026-05-22T15:38:34+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "People"
-      ],
-      "summary": "Chip designer Reiner Pope explains the technical fundamentals of semiconductor architecture and the engineering tradeoffs behind building AI accelerators from first principles. The conversation gives investors a deeper technical grounding in the hardware layer underpinning the current AI compute boom.",
-      "audio": "https://api.substack.com/feed/podcast/198847047/2743eb4e51ed68a1e96ee4dd1d97ebdf.mp3"
     }
   ]
 }
