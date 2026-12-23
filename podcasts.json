@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T00:52:51.636619+00:00",
+  "updated": "2026-12-23T09:22:15.882010+00:00",
   "items": [
+    {
+      "title": "Replay - A 17 Time Midas Lister on Greatness, the $6T AI Teammate Market, Why AI Sovereignty Is Critical, and Who Wins the Battle Between Incumbents and Startups (Navin Chaddha)",
+      "url": "https://fullratchet.net/replay-navin-chaddha",
+      "source": "The Full Ratchet",
+      "host": "Nick Moran",
+      "category": "GP / Firm",
+      "duration": "50 min",
+      "published": "2026-12-23T09:00:00+00:00",
+      "audio": "https://traffic.libsyn.com/secure/fullratchet/Replay_-_Navin_Chaddha_Full_Audio_Episode.mp3?dest-id=204448",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
       "url": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -14153,21 +14167,6 @@
       ],
       "summary": "Chip designer Reiner Pope explains the technical fundamentals of semiconductor architecture and the engineering tradeoffs behind building AI accelerators from first principles. The conversation gives investors a deeper technical grounding in the hardware layer underpinning the current AI compute boom.",
       "audio": "https://api.substack.com/feed/podcast/198847047/2743eb4e51ed68a1e96ee4dd1d97ebdf.mp3"
-    },
-    {
-      "title": "Hugging Face's Clem Delangue on Open Source AI and the LLM Bubble | MTS Live",
-      "url": "https://a16z.simplecast.com/episodes/hugging-faces-clem-delangue-on-open-source-ai-and-the-llm-bubble-mts-live-ptSZ3KKP",
-      "source": "a16z Podcast",
-      "host": "Andreessen Horowitz",
-      "category": "GP / Firm",
-      "duration": "15 min",
-      "published": "2026-05-22T10:00:00+00:00",
-      "topics": [
-        "AI & Deep Tech",
-        "People"
-      ],
-      "summary": "Hugging Face co-founder Clem Delangue discusses the state of open-source AI development and pushes back on narratives of an LLM valuation bubble. The live conversation likely covers competitive dynamics between open and closed model ecosystems and implications for developers and enterprises. Valuable for LPs assessing risk in AI infrastructure investments.",
-      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/223749fd-c1f7-4cc8-a580-94f4466b9896/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=223749fd-c1f7-4cc8-a580-94f4466b9896&feed=JGE3yC0V"
     }
   ]
 }
