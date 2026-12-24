@@ -1,6 +1,565 @@
 {
-  "updated": "2026-12-24T09:37:34.349677+00:00",
+  "updated": "2026-12-24T18:03:04.177102+00:00",
   "items": [
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T17:05:01+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T16:38:02+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+      "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T16:19:02+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T16:01:28+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The Hackintosh Is Back",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T15:42:51+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T15:40:17+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T15:28:40+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "How Envoura is building a recycling business beyond textiles",
+      "url": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T15:28:34+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "5 Interesting Learnings from Okta at $3.3 Billion in Revenue: Stock Up 167%, 109% NRR, and AI Is Driving Upgrades Before It Drives AI Revenue",
+      "url": "https://www.saastr.com/5-interesting-learnings-from-okta-at-3-3-billion-in-revenue-stock-up-147-109-nrr-and-ai-is-driving-upgrades-before-it-drives-ai-revenue/",
+      "source": "SaaStr",
+      "region": "US",
+      "kind": "press",
+      "published": "2026-12-24T15:00:37+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T15:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+      "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T14:54:05+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Will Instant Househelp Get Its House In Order In 2027?",
+      "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T14:48:07+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
+      "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T14:19:09+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T14:10:34+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Scripbox files confidential IPO papers with SEBI",
+      "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T14:07:16+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+      "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:51:27+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
+      "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:49:25+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+      "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:46:56+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T13:45:26+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T13:33:24+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+      "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:33:06+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
+      "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:26:42+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Credit score and phone could shape car insurance price at Acko",
+      "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:19:31+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+      "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T13:13:53+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T13:12:45+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "We Vibe Coded Our Own CRM. V1 Took a Day. Making It Great Took a Year and 500 to 1,000 Hours.",
+      "url": "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
+      "source": "SaaStr",
+      "region": "US",
+      "kind": "press",
+      "published": "2026-12-24T13:00:49+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Government urges balance between ecommerce boom and buyer protection",
+      "url": "https://yourstory.com/2026/12/govt-urges-balance-between-ecommerce-boom-buyer-protection",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T12:55:42+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Government begins consultations on online safety for citizens: IT Minister",
+      "url": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T12:49:59+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T12:47:51+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts",
+      "url": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T12:47:14+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
+      "url": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T12:02:07+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "2026 YEAR IN REVIEW: Must-See VC Twitter Fights Starring Vinod Khosla, Matthew Prince, Keith Rabois, A16z, Sarah Guo, Brendan Foody, and More",
+      "url": "https://www.newcomer.co/p/2026-year-in-review-must-see-vc-twitter",
+      "source": "Newcomer",
+      "region": "US",
+      "kind": "press",
+      "published": "2026-12-24T12:02:05+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T11:33:09+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Neuralink Blindsight awaits FDA nod for first human implant",
+      "url": "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T11:32:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T11:23:22+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T11:07:04+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Mapping the trailblazing startups in Australia’s AI sector",
+      "url": "https://www.techinasia.com/visual-story/mapping-trailblazing-startups-australias-ai-sector",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-24T11:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "What went wrong at Shoffr? Co-founder Vikas Bardia speaks out",
+      "url": "https://yourstory.com/2026/12/what-went-wrong-at-shoffr-co-founder-vikas-bardia-speaks-out",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T10:29:38+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-24T10:20:46+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+      "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T10:20:17+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+      "url": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T10:11:45+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
+      "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T09:58:25+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Ather Soars, Fino Falters: Inside New-Age Tech Stocks’ Divided 2026",
+      "url": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-24T09:39:35+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
     {
       "title": "India’s Sarvam AI sees fiscal 2026 loss widen on GPU costs",
       "url": "https://www.techinasia.com/swiggy-partners-with-sarvam-to-launch-voice-led-ordering",
@@ -814,6 +1373,19 @@
       "region": "Global",
       "kind": "press",
       "published": "2026-12-23T21:53:41+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Pinnacle Capital secures SVC backing for its Growth & Secondaries Fund",
+      "url": "https://www.wamda.com/2026/12/pinnacle-capital-secures-svc-backing-growth-secondaries-fund",
+      "source": "Wamda",
+      "region": "MENA",
+      "kind": "press",
+      "published": "2026-12-23T21:29:36+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -11117,279 +11689,6 @@
       "summary": ""
     },
     {
-      "title": "Udaan narrows its focus to find profitability",
-      "url": "https://www.techinasia.com/udaan-narrows-focus-find-profitability",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T04:05:21+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "What we learned when we gave our AI agent a second opinion",
-      "url": "https://e27.co/what-we-learned-when-we-gave-our-ai-agent-a-second-opinion-20261216/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T04:00:04+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "India’s startup funding, as explained in charts",
-      "url": "https://www.techinasia.com/visual-story/capital-india-indias-funding-landscape",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T04:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "My first hardware project in Shenzhen",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T03:26:32+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Old timber, new technology: How a furniture maker is using AI to give recycled hardwood a new life",
-      "url": "https://www.smartcompany.com.au/partner-content/the-wattle-road/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-18T03:23:41+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Cloudflare to bring its platform to customer data centers",
-      "url": "https://www.techinasia.com/cloudflare-raises-forecast-ai-agent-demand-grows",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:22:29+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Meet Vocare, the startup helping Australia’s migrant care workers find their voice",
-      "url": "https://www.startupdaily.net/partner-content/vocare-australias-migrant-care-app-built-on-claude/",
-      "source": "Startup Daily",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-18T03:17:07+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Is it worth buying a $5,000 snow removal robot to replace traditional tools and tend your yard year-round?",
-      "url": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:10:55+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mistral previews open-weight AI models built with Nvidia",
-      "url": "https://www.techinasia.com/mistral-early-talks-raise-34b-23b-valuation",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:09:44+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Nvidia shares jump 12% after US officials back chip sales",
-      "url": "https://www.techinasia.com/nvidias-delayed-filing-reveals-probes-export-risks",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:05:05+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "You know you need cybersecurity help. CyberSG Atlas helps you work out what to look for",
-      "url": "https://e27.co/you-know-you-need-cybersecurity-help-cybersg-atlas-helps-you-work-out-what-to-look-for-20261218/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:04:09+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Insta360 X6 Harry Potter Edition features Hogwarts sorting and spell-controlled shooting",
-      "url": "https://technode.com/2026/12/18/insta360-x6-harry-potter-edition-features-hogwarts-sorting-and-spell-controlled-shooting/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:01:30+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "From downloads to real-world impact: Why startups must rethink user engagement",
-      "url": "https://e27.co/from-downloads-to-real-world-impact-why-startups-must-rethink-user-engagement-20261216/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:00:51+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The Indonesian AI startup that won’t die",
-      "url": "https://www.techinasia.com/the-indonesian-ai-startup-that-wont-die",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T03:00:40+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
-      "url": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-18T03:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "AI stocks lifted Bitcoin. Can they keep it up?",
-      "url": "https://e27.co/ai-stocks-lifted-bitcoin-can-they-keep-it-up-20261218/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T02:57:26+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "HK payment app X Wallet expands instalments to 500 outlets",
-      "url": "https://www.techinasia.com/uk-fintech-firm-revolut-opens-india-waitlist-digital-payments",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T02:56:36+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T02:53:49+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "US AI lab Pathway develops method to speed up AI computing",
-      "url": "https://www.techinasia.com/sg-minister-highlights-ai-adoption-pitfalls-in-sea",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T02:52:26+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Singapore’s LionsBot raises $84m in series B2 round",
-      "url": "https://www.techinasia.com/mapping-southeast-asias-physical-ai-startup-ecosystem",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T02:40:36+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Indian Gaming In 2027, ixigo Checks Into Yatra & More",
-      "url": "https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-18T02:30:24+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "Gym, Hyrox, rehab: the physio is the workout junkie’s new best friend",
       "url": "https://the-ken.com/story/gym-hyrox-rehab-the-physio-is-the-workout-junkies-new-best-friend/",
       "source": "The Ken",
@@ -11403,285 +11702,12 @@
       "summary": ""
     },
     {
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "url": "https://github.com/tczajka/slow-sort",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T02:14:33+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T01:32:25+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "ACCC calls for Uber Eats, DoorDash fee transparency as restaurants chase profitability",
-      "url": "https://www.smartcompany.com.au/hospitality/accc-calls-for-uber-eats-doordash-fee-transparency-as-restaurants-chase-profitability/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-18T01:21:20+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Social media users ask where’s the December slowdown as ‘circling back in 2027’ goes MIA",
-      "url": "https://www.smartcompany.com.au/people-human-resources/social-media-users-ask-wheres-the-december-slowdown-circling-back-in-2027-goes-mia/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-18T01:08:53+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "APAC asset managers only partly ready for AI risks: survey",
-      "url": "https://www.techinasia.com/permira-warburg-buy-investment-software-firm-clearwater-84b",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T01:05:21+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T01:02:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Born in Vietnam, incorporated elsewhere: Why startups move their holding companies offshore",
-      "url": "https://e27.co/born-in-vietnam-incorporated-elsewhere-why-startups-move-their-holding-companies-offshore-20261202/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T01:00:52+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Chinese robot maker Lumos Robotics eyes 2028 IPO",
-      "url": "https://www.techinasia.com/chinese-robot-maker-lumos-robotics-eyes-2028-ipo",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T01:00:49+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The trust dividend: What Asia’s founders and business leaders must carry into 2027",
-      "url": "https://e27.co/the-trust-dividend-what-asias-founders-and-business-leaders-must-carry-into-2027-20261216/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T01:00:14+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Seven Aussie startups that raised $424.5 million this week",
-      "url": "https://www.smartcompany.com.au/startupsmart/seven-aussie-startups-raised-424-5-million-this-week/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-18T00:46:30+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T00:33:39+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "url": "https://www.pi.website/blog/pi1",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-18T00:32:18+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Cars24 spins off AI, but can it sell?",
-      "url": "https://www.techinasia.com/cars24-spins-off-ai-but-can-it-sell",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:30:15+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Kuaishou gets $62.2m penalty over unvetted takeaway stores",
-      "url": "https://www.techinasia.com/kuaishou-tests-express-delivery-to-expand-e-commerce",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:25:03+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Google releases open biomedical AI model that runs locally",
-      "url": "https://www.techinasia.com/google-releases-medgemma-2-open-ai-model-clinical-apps",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:18:33+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "GitLab 19.7 adds AI tools, stronger secret scanning",
-      "url": "https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:08:11+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Opera’s MiniPay lets Brazilians turn Pix payments into USDT",
-      "url": "https://www.techinasia.com/network-operator-lumen-ai-bots-top-web-traffic",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:04:01+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "A Violent Rotation Beneath the Surface",
       "url": "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
       "source": "Tomasz Tunguz",
       "region": "US",
       "kind": "gp",
       "published": "2026-12-18T00:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mapping India’s cleantech key players",
-      "url": "https://www.techinasia.com/visual-story/india-clean-tech-landscape-map",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-18T00:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "EU hits TikTok with record $3.1 billion fine over ‘addictive’ design",
-      "url": "https://www.smartcompany.com.au/information-technology/eu-hits-tiktok-with-record-3-1-billion-fine-addictive-design/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-17T23:42:40+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Australia’s cyber crisis: Albanese calls National Cabinet, latest updates on Woolworths, Yotpo and more",
-      "url": "https://www.smartcompany.com.au/information-technology/australia-cyber-crisis-albanese-national-cabinet-latest-updates-woolworths-yotpo-more/",
-      "source": "SmartCompany",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-17T23:34:38+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-17T22:55:45+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -11890,19 +11916,6 @@
       "region": "US",
       "kind": "gp",
       "published": "2026-12-16T21:06:31+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Codebase Technologies secures $5 million to accelerate AI adoption in banking",
-      "url": "https://www.wamda.com/2026/12/codebase-technologies-secures-5-million-accelerate-ai-adoption-banking",
-      "source": "Wamda",
-      "region": "MENA",
-      "kind": "press",
-      "published": "2026-12-16T17:15:32+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -12319,19 +12332,6 @@
       "region": "US",
       "kind": "gp",
       "published": "2026-12-09T21:46:42+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Inference Providers Move to Invest in GPUs as Neoclouds Demand Upfront Payment",
-      "url": "https://www.newcomer.co/p/inference-providers-move-to-invest",
-      "source": "Newcomer",
-      "region": "US",
-      "kind": "press",
-      "published": "2026-12-08T15:37:55+00:00",
       "topics": [
         "Market & Data"
       ],
