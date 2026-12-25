@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T09:41:54.736478+00:00",
+  "updated": "2026-12-25T18:04:05.719517+00:00",
   "items": [
+    {
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "source": "a16z Podcast",
+      "host": "Andreessen Horowitz",
+      "category": "GP / Firm",
+      "duration": "97 min",
+      "published": "2026-12-25T11:00:00+00:00",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
+      "topics": [
+        "Opinion"
+      ],
+      "summary": ""
+    },
     {
       "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
       "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
@@ -14146,21 +14160,6 @@
       ],
       "summary": "This episode examines why traditional SaaS businesses haven't been disrupted as quickly as some predicted despite AI's rise, exploring the durability of existing software moats. It offers a data-driven lens on where AI is complementing versus replacing enterprise software incumbents. Useful for GPs evaluating software portfolio companies amid AI hype cycles.",
       "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/4d27f71b-0d5c-4dc2-9cdc-ce3d422a600e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=4d27f71b-0d5c-4dc2-9cdc-ce3d422a600e&feed=JGE3yC0V"
-    },
-    {
-      "title": "509. The Downstream Effects of SpaceX, OpenAI, and Anthropic Soaking Up $3T in the Public Market, Who Is Netscape and Who Is Google in the AI Era, and the Impact of Private Credit Redemption Requests on PE and VC (Sandesh Patnam)",
-      "url": "https://fullratchet.net/sandesh-patnam",
-      "source": "The Full Ratchet",
-      "host": "Nick Moran",
-      "category": "GP / Firm",
-      "duration": "53 min",
-      "published": "2026-05-25T08:00:00+00:00",
-      "topics": [
-        "Market & Data",
-        "Funds & LPs"
-      ],
-      "summary": "Sandesh Patnam examines how mega-valuations at SpaceX, OpenAI, and Anthropic are pulling capital away from public markets and reshaping platform dynamics, drawing historical parallels to Netscape and Google. He also addresses how private credit redemption pressures could ripple into PE and VC liquidity, a critical concern for allocators.",
-      "audio": "https://traffic.libsyn.com/secure/fullratchet/Sandesh_Patnam_Full_Audio_Episode.mp3?dest-id=204448"
     }
   ]
 }
