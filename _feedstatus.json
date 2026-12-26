@@ -7,7 +7,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -40,7 +40,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 3,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -51,7 +51,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 6,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -62,7 +62,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 17,
+    "new": 7,
     "via": "direct"
   },
   {
@@ -84,7 +84,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 5,
+    "new": 2,
     "via": "direct"
   },
   {
@@ -95,7 +95,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 3,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -106,19 +106,19 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 1,
+    "new": 0,
     "via": "direct"
   },
   {
     "name": "Tech.eu",
     "kind": "press",
     "url": "https://tech.eu/feed/",
-    "status": 200,
-    "bozo": 0,
+    "status": 403,
+    "bozo": 1,
     "error": null,
     "entries": 20,
-    "new": 3,
-    "via": "direct"
+    "new": 0,
+    "via": "proxy"
   },
   {
     "name": "EU-Startups",
@@ -139,19 +139,18 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 4,
+    "new": 5,
     "via": "direct"
   },
   {
     "name": "MENAbytes",
     "kind": "press",
     "url": "https://www.menabytes.com/feed/",
-    "status": 202,
-    "bozo": 1,
-    "error": "<unknown>:2:119: not well-formed (invalid token)",
+    "status": null,
+    "bozo": 0,
+    "error": "EXC Remote end closed connection without response",
     "entries": 0,
-    "new": 0,
-    "via": "direct"
+    "new": 0
   },
   {
     "name": "StartupScene ME",
@@ -183,7 +182,7 @@
     "bozo": 0,
     "error": null,
     "entries": 24,
-    "new": 0,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -194,7 +193,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 0,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -238,7 +237,7 @@
     "bozo": 0,
     "error": null,
     "entries": 36,
-    "new": 1,
+    "new": 6,
     "via": "direct"
   },
   {
@@ -326,7 +325,7 @@
     "bozo": 0,
     "error": null,
     "entries": 100,
-    "new": 7,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -346,10 +345,10 @@
     "url": "https://www.lavca.org/feed/",
     "status": 403,
     "bozo": 1,
-    "error": "<unknown>:2:39: junk after document element",
-    "entries": 0,
+    "error": null,
+    "entries": 10,
     "new": 0,
-    "via": "direct"
+    "via": "proxy"
   },
   {
     "name": "LABS",
@@ -370,7 +369,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 4,
     "via": "direct"
   },
   {
@@ -401,7 +400,7 @@
     "url": "https://www.bvp.com/rss.xml",
     "status": 404,
     "bozo": 1,
-    "error": "<unknown>:2:37782: junk after document element",
+    "error": "<unknown>:2:37825: junk after document element",
     "entries": 0,
     "new": 0,
     "via": "direct"
@@ -454,11 +453,11 @@
     "name": "AVC · Fred Wilson",
     "kind": "gp",
     "url": "https://avc.com/feed",
-    "status": 415,
+    "status": 301,
     "bozo": 1,
-    "error": "<unknown>:7:2: mismatched tag",
-    "entries": 0,
-    "new": 0,
+    "error": "<unknown>:43:5: not well-formed (invalid token)",
+    "entries": 1,
+    "new": 1,
     "via": "direct"
   },
   {
@@ -469,7 +468,7 @@
     "bozo": 0,
     "error": null,
     "entries": 20,
-    "new": 2,
+    "new": 3,
     "via": "direct"
   },
   {
@@ -480,7 +479,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 2,
+    "new": 5,
     "via": "direct"
   },
   {
@@ -498,11 +497,11 @@
     "name": "Clouded Judgement",
     "kind": "gp",
     "url": "https://cloudedjudgement.substack.com/feed",
-    "status": 200,
-    "bozo": 0,
-    "error": null,
-    "entries": 20,
-    "new": 9,
+    "status": 403,
+    "bozo": 1,
+    "error": "<unknown>:2:1326: not well-formed (invalid token)",
+    "entries": 0,
+    "new": 0,
     "via": "direct"
   },
   {
@@ -513,7 +512,7 @@
     "bozo": 0,
     "error": null,
     "entries": 10,
-    "new": 2,
+    "new": 3,
     "via": "direct"
   }
 ]
