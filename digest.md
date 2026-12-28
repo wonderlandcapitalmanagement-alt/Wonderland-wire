@@ -1,27 +1,27 @@
-# The Wonderland Brief — week of 2026-12-21
+# The Wonderland Brief — week of 2026-12-28
 
 *What moved in venture this week — headlines and conversations worth your attention, from the Wonderland wire.*
 
 ## On the wire
 
-- **[Germany’s Partex.AI acquires Jordanian healthtech Altibbi](https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi)** · Wamda · Dec 21
-- **[Quando o Enamed faz sentido](https://startupi.com.br/quando-o-enamed-faz-sentido/)** · Startupi · Dec 21
-- **[These are the most active investors in India’s startups](https://www.techinasia.com/active-investors-indias-startups)** · Tech in Asia · Dec 21
-- **[What re-building WazirX looked like for its founder in 2026](https://yourstory.com/2026/12/what-re-building-wazirx-looked-like-for-its-founder-in-2026)** · YourStory · Dec 21
-- **[Inside Zurich's robotics revolution](https://sifted.eu/articles/inside-zurichs-robotics-revolution/)** · Sifted · Dec 21
-- **[Bitget wins Austrian approval to expand across EU markets](https://www.techinasia.com/bitget-stop-crypto-trading-services-japan-users)** · Tech in Asia · Dec 21
-- **[Crypto exploits doubled as open-weight AI models spread, Chainalysis finds](https://e27.co/crypto-exploits-doubled-as-open-weight-ai-models-spread-chainalysis-finds-20261221/)** · e27 · Dec 21
-- **[European tech weekly recap: Over €1.8B invested across 85+ deals](https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/)** · Tech.eu · Dec 21
-- **[GoHacking e Venturus firmam parceria para preparar empresas contra riscos da computação quântica](https://startupi.com.br/gohacking-venturus-preparam-empresas-riscos-computacao-quantica/)** · Startupi · Dec 21
-- **[Startup news and updates: daily roundup (December 21, 2026)](https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-21-2026)** · YourStory · Dec 21
+- **[OPINION: Customers who love you aren’t proof of product-market fit](https://www.eu-startups.com/2026/12/opinion-customers-who-love-you-arent-proof-of-product-market-fit/)** · EU-Startups · Dec 28
+- **[Apple flaw being actively exploited, says CERT-In](https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in)** · YourStory · Dec 28
+- **[UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem](https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/)** · Inc42 · Dec 28
+- **[China’s state banks step up defenses against AI, quantum threats](https://www.techinasia.com/us-financial-sector-on-alert-over-potential-cyberattacks)** · Tech in Asia · Dec 28
+- **[The Fault Lines Under the AI Boom](https://www.innerkore.com/blog/ai-boom-fault-lines/)** · Hacker News · Dec 28
+- **[Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman](https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/)** · Inc42 · Dec 28
+- **[US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)** · Hacker News · Dec 28
+- **[These are the most active investors in Southeast Asia’s startups](https://www.techinasia.com/top-venture-capital-southeast-asia)** · Tech in Asia · Dec 28
+- **[23 anos de lições com Donald Trump: a arte de seguir em frente quando tudo conspira contra você](https://startupi.com.br/voce-daria-tres-minutos-a-um-desconhecido/)** · Startupi · Dec 28
+- **[Paraná apresenta números para demonstrar avança como polo de inovação multissetorial](https://startupi.com.br/parana-encerra-2026-com-2457-startups-mapeadas/)** · Startupi · Dec 28
 
 ## In the listening room
 
-- **[Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3)** · How I Built This · 84 min
-- **[The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji](https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m)** · a16z Podcast · 79 min
-- **[🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more](https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated)** · Lenny's Podcast
-- **[Martin Casado: Go Find the Frontier | Dialectic](https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g)** · a16z Podcast · 119 min
-- **[Suno’s CEO Mikey Shulman and DJ Jazzy Jeff on the future of music](https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/06eece87-34c2-41f2-ba9d-80881393a846.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c)** · Masters of Scale · 22 min
+- **[Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3)** · How I Built This · 70 min
+- **[20VC: 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027](https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027)** · The Twenty Minute VC · 50 min
+- **[REPLAY: Inside Apple Software Design [2019]](https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM)** · a16z Podcast · 97 min
+- **[REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]](https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66)** · a16z Podcast · 42 min
+- **[From layoffs to Canva’s AI “holy grail”: Melanie Perkins on refounding](https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/5e48638b-d970-4b43-aba5-fbab824a7c60.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c)** · Masters of Scale · 24 min
 
 ---
 *Assembled from the [Wonderland wire](https://wonderland-venture-intelligence.vercel.app/track.html) and [Airwaves](https://wonderland-venture-intelligence.vercel.app/listen.html). For information only — not investment advice.*
