@@ -1,6 +1,474 @@
 {
-  "updated": "2026-12-30T13:23:20.306514+00:00",
+  "updated": "2026-12-30T23:45:44.940588+00:00",
   "items": [
+    {
+      "title": "Kiwi startup Vessev unveils 42-seat electric ferry for Hobart and Sydney",
+      "url": "https://www.startupdaily.net/topic/business/kiwi-startup-vessev-unveils-42-seat-electric-ferry-for-hobart-and-sydney/",
+      "source": "Startup Daily",
+      "region": "ANZ",
+      "kind": "press",
+      "published": "2026-12-30T23:20:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T23:00:52+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "A Forge for Fossil Repositories",
+      "url": "https://zeitforge.app/r/dmestas/quarry",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T22:50:20+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T22:47:32+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T22:34:47+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T22:10:02+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T22:09:49+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T21:55:29+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T20:12:23+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+      "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T20:08:18+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T19:51:05+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T19:38:51+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Past Imperfect: The art of telling the full story",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T19:22:42+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T19:16:35+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "My Dinner with Rasputin (1924)",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T19:16:23+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T18:49:46+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Starlink, Jio, OneWeb still await spectrum allocation for satellite broadband services",
+      "url": "https://yourstory.com/2026/12/starlink-jio-satellite-and-oneweb-get-licence-for-satellite-internet",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T17:55:16+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
+      "url": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve",
+      "source": "YourStory",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T17:50:30+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T17:30:17+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T17:21:28+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T17:05:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T16:50:14+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T16:45:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T16:38:29+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T16:34:35+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+      "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+      "source": "EU-Startups",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-30T16:25:54+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Your Agents Will Pick Your Next Vendors. Most Vendors Aren’t Ready.",
+      "url": "https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/",
+      "source": "SaaStr",
+      "region": "US",
+      "kind": "press",
+      "published": "2026-12-30T16:10:08+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T15:43:18+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+      "url": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T15:30:05+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T15:27:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+      "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T15:08:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Cyber Was the B2B Story of the Year: The Average Stock Is Up 66%. Software Is Down 9%.",
+      "url": "https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/",
+      "source": "SaaStr",
+      "region": "US",
+      "kind": "press",
+      "published": "2026-12-30T15:00:44+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T15:00:00+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2026-12-30T14:28:52+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "“I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industries",
+      "url": "https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/",
+      "source": "EU-Startups",
+      "region": "Europe",
+      "kind": "press",
+      "published": "2026-12-30T13:32:08+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
+      "url": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/",
+      "source": "Inc42",
+      "region": "India",
+      "kind": "press",
+      "published": "2026-12-30T13:30:43+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
     {
       "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
       "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
@@ -385,6 +853,19 @@
       "region": "Europe",
       "kind": "press",
       "published": "2026-12-30T07:28:52+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "India probes CoinSwitch over $5b in cross-border crypto flows",
+      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability",
+      "source": "Tech in Asia",
+      "region": "Southeast Asia",
+      "kind": "press",
+      "published": "2026-12-30T07:22:25+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -1100,6 +1581,19 @@
       "region": "Global",
       "kind": "press",
       "published": "2026-12-30T00:02:26+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Shrink or Switch",
+      "url": "https://tomtunguz.com/base-rates-for-ndr-in-2027/",
+      "source": "Tomasz Tunguz",
+      "region": "US",
+      "kind": "gp",
+      "published": "2026-12-30T00:00:00+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -10636,64 +11130,12 @@
       "summary": ""
     },
     {
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-23T00:08:06+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "I love you, William Morris",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-23T00:06:52+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Asia’s tech investors with the highest exit rates",
-      "url": "https://www.techinasia.com/asias-tech-investors-highest-exit-rate",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-23T00:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "Allegra Spender v Treasury: what the ATO’s draft CGT rulings mean for startups",
       "url": "https://www.startupdaily.net/topic/politics-news-analysis/allegra-spender-v-treasury-what-the-atos-draft-cgt-rulings-mean-for-startups/",
       "source": "Startup Daily",
       "region": "ANZ",
       "kind": "press",
       "published": "2026-12-22T23:55:06+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T23:19:13+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -10714,77 +11156,12 @@
       "summary": ""
     },
     {
-      "title": "Web images leak private information",
-      "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T22:58:55+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T22:48:24+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T22:40:46+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T22:36:08+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "The best growth plan for 2027: Do less, and stick with it",
       "url": "https://www.startupdaily.net/advice/business-strategy/the-best-growth-plan-for-2027-do-less-and-stick-with-it/",
       "source": "Startup Daily",
       "region": "ANZ",
       "kind": "press",
       "published": "2026-12-22T22:17:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T22:02:33+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -10805,116 +11182,12 @@
       "summary": ""
     },
     {
-      "title": "Post-Millennium Problems",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T21:39:26+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T21:20:14+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "Long-standing Australian retailer Cue to close all stores, axe 350 staff",
       "url": "https://www.smartcompany.com.au/retail/australian-retailer-cue-to-close-all-stores-axe-350-staff/",
       "source": "SmartCompany",
       "region": "ANZ",
       "kind": "press",
       "published": "2026-12-22T21:16:20+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T21:13:30+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T20:43:51+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T20:37:35+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T20:33:31+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T20:30:35+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T20:30:12+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -10935,71 +11208,6 @@
       "summary": ""
     },
     {
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T19:56:29+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T19:47:35+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T19:46:26+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T19:28:08+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T17:56:45+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "India’s Startup Ecosystem Faces a Crisis of Confidence as the US AI Boom Beckons",
       "url": "https://www.newcomer.co/p/indias-startup-ecosystem-faces-a",
       "source": "Newcomer",
@@ -11013,194 +11221,12 @@
       "summary": ""
     },
     {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T17:21:32+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T17:21:13+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T16:41:50+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T16:36:21+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "W3C Security incident of 19–20 December 2026",
-      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T16:23:26+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T15:58:09+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Show HN: Native macOS Immich App",
-      "url": "https://semblense.ricobeck.de",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T15:53:08+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T15:45:15+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
-      "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-      "source": "EU-Startups",
-      "region": "Europe",
-      "kind": "press",
-      "published": "2026-12-22T15:39:21+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake’s Comeback, and Why the Best B2B Agent We Used Is One We Built",
-      "url": "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
-      "source": "SaaStr",
-      "region": "US",
-      "kind": "press",
-      "published": "2026-12-22T15:35:27+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "Byzanlink secures $4.7 million to automate digital asset management",
       "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
       "source": "Wamda",
       "region": "MENA",
       "kind": "press",
       "published": "2026-12-22T15:19:19+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
-      "url": "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/",
-      "source": "SaaStr",
-      "region": "US",
-      "kind": "press",
-      "published": "2026-12-22T15:00:57+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-22T15:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
-      "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-22T14:50:53+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
-      "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-22T14:33:07+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -11448,19 +11474,6 @@
       "region": "US",
       "kind": "gp",
       "published": "2026-12-22T00:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Edtech unicorn Go1’s Australian R&D arm loses $174 million in two years",
-      "url": "https://www.startupdaily.net/topic/business/edtech-unicorn-go1s-australian-rd-arm-loses-174-million-in-two-years/",
-      "source": "Startup Daily",
-      "region": "ANZ",
-      "kind": "press",
-      "published": "2026-12-21T23:38:12+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -12189,19 +12202,6 @@
       "region": "Global",
       "kind": "press",
       "published": "2026-12-15T13:02:59+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "State of AI 2026 : Office Hours with Peter Walker",
-      "url": "https://tomtunguz.com/state-of-ai-2026-office-hours/",
-      "source": "Tomasz Tunguz",
-      "region": "US",
-      "kind": "gp",
-      "published": "2026-12-15T00:00:00+00:00",
       "topics": [
         "Market & Data"
       ],
