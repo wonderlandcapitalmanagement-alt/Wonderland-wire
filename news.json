@@ -1,6 +1,97 @@
 {
-  "updated": "2027-01-01T19:13:14.214861+00:00",
+  "updated": "2027-01-02T01:45:24.821303+00:00",
   "items": [
+    {
+      "title": "OpenAudible Has Been Discontinued",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-02T00:52:42+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T23:40:58+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T22:25:11+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T22:17:40+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T21:00:50+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T20:54:03+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T20:14:16+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
     {
       "title": "OoOpsie: A new project from Matt Godbolt",
       "url": "https://ooopsie.dev/#program=sum-array",
@@ -93,6 +184,19 @@
       "summary": ""
     },
     {
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T16:58:18+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News",
@@ -119,12 +223,38 @@
       "summary": ""
     },
     {
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T16:26:24+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
       "title": "The SaaSpocalypse of 2026 Was Real. Cybersecurity Hid It.",
       "url": "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/",
       "source": "SaaStr",
       "region": "US",
       "kind": "press",
       "published": "2027-01-01T16:00:23+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T16:00:15+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -177,6 +307,19 @@
       "region": "Global",
       "kind": "press",
       "published": "2027-01-01T15:42:20+00:00",
+      "topics": [
+        "Market & Data"
+      ],
+      "category": "Market & Data",
+      "summary": ""
+    },
+    {
+      "title": "Italian Radio 1983: A technical discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "source": "Hacker News",
+      "region": "Global",
+      "kind": "press",
+      "published": "2027-01-01T15:42:15+00:00",
       "topics": [
         "Market & Data"
       ],
@@ -11013,155 +11156,12 @@
       "summary": ""
     },
     {
-      "title": "Zeekr 001 teams up with Batman for global limited-edition package, open to all 2027 models",
-      "url": "https://technode.com/2026/12/24/zeekr-001-teams-up-with-batman-for-global-limited-edition-package-open-to-all-2027-models/",
-      "source": "TechNode",
-      "region": "North Asia",
-      "kind": "press",
-      "published": "2026-12-24T03:16:40+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Your next customer may never click a link: What AI search means for your website",
-      "url": "https://e27.co/your-next-customer-may-never-click-a-link-what-ai-search-means-for-your-website-20261217/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T03:00:01+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
-      "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
-      "source": "YourStory",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-24T03:00:00+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Pony.ai, Verne, Uber plan Berlin robotaxi launch in 2027",
-      "url": "https://www.techinasia.com/uber-chinas-ponyai-test-robotaxis-london",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T02:36:49+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
       "title": "Who will hire the Class of 2027?",
       "url": "https://the-ken.com/story/who-will-hire-the-class-of-2027/",
       "source": "The Ken",
       "region": "India",
       "kind": "press",
       "published": "2026-12-24T02:30:32+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
-      "url": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/",
-      "source": "Inc42",
-      "region": "India",
-      "kind": "press",
-      "published": "2026-12-24T02:30:15+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "source": "Hacker News",
-      "region": "Global",
-      "kind": "press",
-      "published": "2026-12-24T02:13:48+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "For SMEs, master data decides more of a system project than the software you choose",
-      "url": "https://e27.co/for-smes-master-data-decides-more-of-a-system-project-than-the-software-you-choose-20261217/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T02:00:46+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "DHL warns of supply chain delays for Asia Pacific data centers",
-      "url": "https://www.techinasia.com/nvidia-joins-103m-series-d-for-uk-self-driving-startup-oxa",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T01:46:54+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Four in 10 developers have shipped AI-written code they did not fully understand",
-      "url": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T01:30:44+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Lack of traction is not always a product problem, sometimes it is a geography problem",
-      "url": "https://e27.co/lack-of-traction-is-not-always-a-product-problem-sometimes-it-is-a-geography-problem-20261217/",
-      "source": "e27",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T01:00:55+00:00",
-      "topics": [
-        "Market & Data"
-      ],
-      "category": "Market & Data",
-      "summary": ""
-    },
-    {
-      "title": "Mistral sees opening in Asia as US curbs hit Chinese labs",
-      "url": "https://www.techinasia.com/mistral-sees-opening-asia-curbs-hit-chinese-labs",
-      "source": "Tech in Asia",
-      "region": "Southeast Asia",
-      "kind": "press",
-      "published": "2026-12-24T01:00:18+00:00",
       "topics": [
         "Market & Data"
       ],
